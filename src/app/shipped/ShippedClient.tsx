@@ -37,10 +37,10 @@ const MONTH_NAMES: Record<string, string> = {
 }
 
 const METRICS = [
-  { label: 'Dated Ships', value: '295 capabilities delivered across 24 active weeks' },
+  { label: 'Dated Ships', value: '320 capabilities delivered across 26 active weeks' },
   { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
-  { label: 'Active Days', value: '116 working days with attributable verified ships' },
-  { label: 'Doctrines', value: '75 architectural inventions and governance patterns' },
+  { label: 'Active Days', value: '123 working days with attributable verified ships' },
+  { label: 'Doctrines', value: '79 architectural inventions and governance patterns' },
   { label: 'Peak Velocity', value: 'September 2026 (99 verified capability ships)' },
   { label: 'Longest Streak', value: '22 consecutive calendar days of continuous deployment' },
 ]

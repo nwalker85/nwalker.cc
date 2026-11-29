@@ -9,7 +9,7 @@ describe('Shipped page', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Shipped' })).toBeTruthy()
     expect(screen.getByText('Delivery Metrics')).toBeTruthy()
     expect(screen.getByText('Dated Ships')).toBeTruthy()
-    expect(screen.getByText(/295 capabilities delivered across 24 active weeks/)).toBeTruthy()
+    expect(screen.getByText(/320 capabilities delivered across 26 active weeks/)).toBeTruthy()
   })
 
   it('renders filter controls and spheres', () => {
@@ -26,7 +26,7 @@ describe('Shipped page', () => {
     const input = screen.getByPlaceholderText(/Filter by capability/i)
     fireEvent.change(input, { target: { value: 'Domain Intelligence Schema' } })
 
-    expect(screen.getByText(/Showing 4 of 295 capabilities/)).toBeTruthy()
+    expect(screen.getByText(/Showing 4 of 320 capabilities/)).toBeTruthy()
     expect(screen.getByText(/Automated Domain Intelligence Schema CDN deployment/)).toBeTruthy()
   })
 })

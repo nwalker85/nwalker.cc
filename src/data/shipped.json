@@ -29,7 +29,7 @@
     "date": "2026-06-12",
     "week": "2026-06-01",
     "month": "2026-06",
-    "shipped": "Landed nwalker.cc v2.1 authority pages (`/enterprise` rebuild, Architecting Certainty playbook, healthcare voice AI patterns, synthetic post-deploy smoke monitoring; PR #8\u2013#11)",
+    "shipped": "Landed nwalker.cc v2.1 authority pages (`/enterprise` rebuild, Architecting Certainty playbook, healthcare voice AI patterns, synthetic post-deploy smoke monitoring; PR #8–#11)",
     "impact": "established core consultative service collateral and verified public uptime tracking.",
     "repos": [
       "Publishing"
@@ -48,7 +48,7 @@
     "date": "2026-06-12",
     "week": "2026-06-01",
     "month": "2026-06",
-    "shipped": "Overhauled Heimdall device identity architecture with `identity_owners` migration (104), dedicated activity and conversation tabs, and split insights API (PR #592\u2013#603)",
+    "shipped": "Overhauled Heimdall device identity architecture with `identity_owners` migration (104), dedicated activity and conversation tabs, and split insights API (PR #592–#603)",
     "impact": "decoupled heavy analytics queries from core inventory and unified physical owner mapping.",
     "repos": [
       "Heimdall"
@@ -266,7 +266,7 @@
     "shipped": "Built streamable-HTTP outbound proxy with Outline upstream support in Bifrost (PR #23)",
     "impact": "enabled real-time tool streaming and knowledge-base query tool execution for agents.",
     "repos": [
-      "Bifr\u00f6st"
+      "Bifröst"
     ],
     "spheres": [
       "execution"
@@ -420,10 +420,10 @@
     "date": "2026-06-30",
     "week": "2026-06-22",
     "month": "2026-06",
-    "shipped": "Shipped Bifrost active tool listing with flexible schema validation and DEFINE FIELD OVERWRITE startup reconciliation (PR #25\u2013#27)",
+    "shipped": "Shipped Bifrost active tool listing with flexible schema validation and DEFINE FIELD OVERWRITE startup reconciliation (PR #25–#27)",
     "impact": "stabilized MCP tool registration and persistent argument schema validation in SurrealDB.",
     "repos": [
-      "Bifr\u00f6st",
+      "Bifröst",
       "Runestack MIS"
     ],
     "spheres": [
@@ -583,7 +583,7 @@
     "week": "2026-06-29",
     "month": "2026-07",
     "shipped": "Bootstrapped `ble-aggregator` (MQTT",
-    "impact": "SQLite \u2192 HTTP/WS API) and RTL-AIS RF telemetry decoders on Huginn platform \u2192 unified Bluetooth Low Energy and maritime/RF AIS radio signals into a single real-time WebSocket stream on edge nodes.",
+    "impact": "SQLite → HTTP/WS API) and RTL-AIS RF telemetry decoders on Huginn platform → unified Bluetooth Low Energy and maritime/RF AIS radio signals into a single real-time WebSocket stream on edge nodes.",
     "repos": [
       "Huginn"
     ],
@@ -659,7 +659,7 @@
     "week": "2026-07-06",
     "month": "2026-07",
     "shipped": "Shipped multi-stage agent workflow stack on feature branch (miner/promote subagents, Capture DB, policy-gated MCP)",
-    "impact": "proved desktop-first mine\u2192stage\u2192review\u2192promote pipeline with live enterprise mail smoke test.",
+    "impact": "proved desktop-first mine→stage→review→promote pipeline with live enterprise mail smoke test.",
     "repos": [
       "Ravenhelm Core"
     ],
@@ -778,10 +778,10 @@
     "date": "2026-07-09",
     "week": "2026-07-06",
     "month": "2026-07",
-    "shipped": "Shipped Hli\u00f0skj\u00e1lf operations command center projection for AIOps (PR #10)",
+    "shipped": "Shipped Hliðskjálf operations command center projection for AIOps (PR #10)",
     "impact": "unified real-time cluster telemetry into a single operational interface.",
     "repos": [
-      "Hli\u00f0skj\u00e1lf"
+      "Hliðskjálf"
     ],
     "spheres": [
       "topology"
@@ -935,7 +935,7 @@
     "week": "2026-07-13",
     "month": "2026-07",
     "shipped": "Landed Forseti Phase 7 (FreeIPA",
-    "impact": "OpenFGA persona sync and check path; PR #10) \u2192 centralized fine-grained authorization checks against directory services.",
+    "impact": "OpenFGA persona sync and check path; PR #10) → centralized fine-grained authorization checks against directory services.",
     "repos": [
       "Forseti"
     ],
@@ -957,7 +957,7 @@
     "impact": "decoupled agent gateway state from ephemeral storage and enabled real-time system introspection.",
     "repos": [
       "Heimdall",
-      "Bifr\u00f6st",
+      "Bifröst",
       "Freyr"
     ],
     "spheres": [
@@ -997,7 +997,7 @@
     "shipped": "Ratified ADR-011 and established estate Cutover Doctrine (born of the Bifrost cutover)",
     "impact": "codified mandatory ADR, data-migration plan, and loud decommissioning gates before replacing any deployed service architecture.",
     "repos": [
-      "Bifr\u00f6st"
+      "Bifröst"
     ],
     "spheres": [
       "execution"
@@ -1038,7 +1038,7 @@
     "date": "2026-07-18",
     "week": "2026-07-13",
     "month": "2026-07",
-    "shipped": "Formatted and rendered r\u00e9sum\u00e9 dynamically from canonical repository on nwalker.cc (PR #21)",
+    "shipped": "Formatted and rendered résumé dynamically from canonical repository on nwalker.cc (PR #21)",
     "impact": "eliminated manual sync between markdown resume source and web presentation.",
     "repos": [
       "Publishing"
@@ -1311,7 +1311,7 @@
     "date": "2026-07-30",
     "week": "2026-07-27",
     "month": "2026-07",
-    "shipped": "Ratified *The Hrafngr\u00edma Manifesto (H2-FM1 \u00b7 Second Edition)*",
+    "shipped": "Ratified *The Hrafngríma Manifesto (H2-FM1 · Second Edition)*",
     "impact": "codified the foundational political and architectural axioms of the sovereign stack (*\"There is no authority without identity\"*, *\"The governed may wear a mask. Power may not\"*, *\"The algorithm decided is 2026's 'I was just following orders'\"*, and *\"No projection owns the source\"*).",
     "repos": [
       "Ravenhelm Core"
@@ -1322,13 +1322,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Ratified The Hrafngr\u00edma Manifesto (H2-FM1)",
-        "short": "Hrafngr\u00edma Manifesto",
+        "title": "Ratified The Hrafngríma Manifesto (H2-FM1)",
+        "short": "Hrafngríma Manifesto",
         "kind": "doctrine"
       }
     ],
-    "milestoneTitle": "Ratified The Hrafngr\u00edma Manifesto (H2-FM1)",
-    "milestoneShort": "Hrafngr\u00edma Manifesto",
+    "milestoneTitle": "Ratified The Hrafngríma Manifesto (H2-FM1)",
+    "milestoneShort": "Hrafngríma Manifesto",
     "milestoneKind": "doctrine"
   },
   {
@@ -1377,7 +1377,7 @@
     "shipped": "Addressed Forgejo by internal LAN/DNS instead of overlay IPs across CI templates, Vedrfolnir, and Runestack",
     "impact": "decoupled sovereign runner CI jobs from overlay routing and eliminated tunnel latency.",
     "repos": [
-      "M\u00edmir",
+      "Mímir",
       "Vidar",
       "Runestack MIS"
     ],
@@ -1440,10 +1440,10 @@
     "date": "2026-08-01",
     "week": "2026-07-27",
     "month": "2026-08",
-    "shipped": "Hardened Vedrfolnir M\u00edmir entity extraction to survive per-entity parsing rejections (PR #11)",
+    "shipped": "Hardened Vedrfolnir Mímir entity extraction to survive per-entity parsing rejections (PR #11)",
     "impact": "unblocked grammar pipeline and ensured valid repository URL emission.",
     "repos": [
-      "M\u00edmir"
+      "Mímir"
     ],
     "spheres": [
       "topology"
@@ -1451,13 +1451,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Created Ve\u00f0rf\u00f6lnir Sovereign Entity Extractor",
-        "short": "Ve\u00f0rf\u00f6lnir Extractor",
+        "title": "Created Veðrfölnir Sovereign Entity Extractor",
+        "short": "Veðrfölnir Extractor",
         "kind": "invention"
       }
     ],
-    "milestoneTitle": "Created Ve\u00f0rf\u00f6lnir Sovereign Entity Extractor",
-    "milestoneShort": "Ve\u00f0rf\u00f6lnir Extractor",
+    "milestoneTitle": "Created Veðrfölnir Sovereign Entity Extractor",
+    "milestoneShort": "Veðrfölnir Extractor",
     "milestoneKind": "invention"
   },
   {
@@ -1465,10 +1465,10 @@
     "date": "2026-08-02",
     "week": "2026-07-27",
     "month": "2026-08",
-    "shipped": "Ratified ADR-008 (T\u00fdr judgment authority, d\u00f3mr, remedy + authority conservation with end-state loop workflow) on Runestack (PR #38)",
-    "impact": "separated agent execution from judicial verification so policy violations trigger deterministic rollback and remediation (`d\u00f3mr`) without human babysitting.",
+    "shipped": "Ratified ADR-008 (Týr judgment authority, dómr, remedy + authority conservation with end-state loop workflow) on Runestack (PR #38)",
+    "impact": "separated agent execution from judicial verification so policy violations trigger deterministic rollback and remediation (`dómr`) without human babysitting.",
     "repos": [
-      "T\u00fdr",
+      "Týr",
       "Runestack MIS"
     ],
     "spheres": [
@@ -1478,13 +1478,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Ratified T\u00fdr Judgment Authority & D\u00f3mr (ADR-008)",
-        "short": "T\u00fdr Judgment (ADR-008)",
+        "title": "Ratified Týr Judgment Authority & Dómr (ADR-008)",
+        "short": "Týr Judgment (ADR-008)",
         "kind": "doctrine"
       }
     ],
-    "milestoneTitle": "Ratified T\u00fdr Judgment Authority & D\u00f3mr (ADR-008)",
-    "milestoneShort": "T\u00fdr Judgment (ADR-008)",
+    "milestoneTitle": "Ratified Týr Judgment Authority & Dómr (ADR-008)",
+    "milestoneShort": "Týr Judgment (ADR-008)",
     "milestoneKind": "doctrine"
   },
   {
@@ -1577,7 +1577,7 @@
     "week": "2026-08-03",
     "month": "2026-08",
     "shipped": "Landed contact intake pipeline on nwalker.cc (`/#contact`",
-    "impact": "n8n \u2192 HubSpot, ADR-005) with credential auth runbook (PR #23) \u2192 automated inbound consulting leads routing directly into CRM.",
+    "impact": "n8n → HubSpot, ADR-005) with credential auth runbook (PR #23) → automated inbound consulting leads routing directly into CRM.",
     "repos": [
       "Publishing"
     ],
@@ -1830,7 +1830,7 @@
     "date": "2026-08-22",
     "week": "2026-08-17",
     "month": "2026-08",
-    "shipped": "Accepted ADR-009 (Coherence Bus / Concurrent Responder Bus) on Runestack with continuous fold-and-speak (\u00a72a)",
+    "shipped": "Accepted ADR-009 (Coherence Bus / Concurrent Responder Bus) on Runestack with continuous fold-and-speak (§2a)",
     "impact": "solved multi-agent cross-talk by folding concurrent specialist insights into a single coherent spoken voice turn without interrupting the user.",
     "repos": [
       "Runestack MIS"
@@ -2033,7 +2033,7 @@
     "week": "2026-08-24",
     "month": "2026-08",
     "shipped": "Shipped declarative GitOps tenant deployer for enterprise voice-agent workflows (config-as-code",
-    "impact": "post-receive hook \u2192 tenant) \u2192 reduced enterprise voice-agent tenant provisioning from hours of manual console clicks to a single `git push`.",
+    "impact": "post-receive hook → tenant) → reduced enterprise voice-agent tenant provisioning from hours of manual console clicks to a single `git push`.",
     "repos": [
       "Ravenhelm Core"
     ],
@@ -2156,10 +2156,10 @@
     "date": "2026-08-30",
     "week": "2026-08-24",
     "month": "2026-08",
-    "shipped": "Landed M\u0153\u00f0r Slice A formal affect model and design specification (amended ADR-009)",
+    "shipped": "Landed Mœðr Slice A formal affect model and design specification (amended ADR-009)",
     "impact": "gave voice personas deterministic emotional continuity (tone, warmth, cadence) across turns instead of flat, robotic TTS defaults.",
     "repos": [
-      "M\u0153\u00f0r",
+      "Mœðr",
       "Doom"
     ],
     "spheres": [
@@ -2169,13 +2169,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Formalized M\u0153\u00f0r Dynamic Affect & Emotion Model",
-        "short": "M\u0153\u00f0r Affect Model",
+        "title": "Formalized Mœðr Dynamic Affect & Emotion Model",
+        "short": "Mœðr Affect Model",
         "kind": "invention"
       }
     ],
-    "milestoneTitle": "Formalized M\u0153\u00f0r Dynamic Affect & Emotion Model",
-    "milestoneShort": "M\u0153\u00f0r Affect Model",
+    "milestoneTitle": "Formalized Mœðr Dynamic Affect & Emotion Model",
+    "milestoneShort": "Mœðr Affect Model",
     "milestoneKind": "invention"
   },
   {
@@ -2304,7 +2304,7 @@
     "date": "2026-09-02",
     "week": "2026-08-31",
     "month": "2026-09",
-    "shipped": "Bootstrapped Vitki next-web scaffold, Helm/Harbor/Argo deployment rails, Kyutai realtime streaming proxy, and Traefik SSO (`v0.1.1`\u2013`v0.1.5`)",
+    "shipped": "Bootstrapped Vitki next-web scaffold, Helm/Harbor/Argo deployment rails, Kyutai realtime streaming proxy, and Traefik SSO (`v0.1.1`–`v0.1.5`)",
     "impact": "delivered self-hosted, SSO-protected real-time neural speech synthesis on K3s with zero external audio API leakage.",
     "repos": [
       "Vitki",
@@ -2371,10 +2371,10 @@
     "date": "2026-09-03",
     "week": "2026-08-31",
     "month": "2026-09",
-    "shipped": "Ratified M\u00edmir Grammar v0.7.0 (workflow profile, CITE overlay, stable anchors, authority squaring)",
+    "shipped": "Ratified Mímir Grammar v0.7.0 (workflow profile, CITE overlay, stable anchors, authority squaring)",
     "impact": "forced every agent workflow step to cite verifiable upstream artifacts (`CITE` overlay) and prove its authority before mutating state.",
     "repos": [
-      "M\u00edmir"
+      "Mímir"
     ],
     "spheres": [
       "topology"
@@ -2382,13 +2382,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Ratified M\u00edmir Grammar & Closed Predicate Calculus",
-        "short": "M\u00edmir Grammar v0.7.0",
+        "title": "Ratified Mímir Grammar & Closed Predicate Calculus",
+        "short": "Mímir Grammar v0.7.0",
         "kind": "invention"
       }
     ],
-    "milestoneTitle": "Ratified M\u00edmir Grammar & Closed Predicate Calculus",
-    "milestoneShort": "M\u00edmir Grammar v0.7.0",
+    "milestoneTitle": "Ratified Mímir Grammar & Closed Predicate Calculus",
+    "milestoneShort": "Mímir Grammar v0.7.0",
     "milestoneKind": "invention"
   },
   {
@@ -2453,10 +2453,10 @@
     "date": "2026-09-04",
     "week": "2026-08-31",
     "month": "2026-09",
-    "shipped": "Landed ADR-0002 Phase 0/1 design pack (CCC rebuild tiers, M\u00edmir tenancy briefs, target DDL)",
+    "shipped": "Landed ADR-0002 Phase 0/1 design pack (CCC rebuild tiers, Mímir tenancy briefs, target DDL)",
     "impact": "verified relational schema transition and containment strategy for the customer intelligence platform.",
     "repos": [
-      "M\u00edmir"
+      "Mímir"
     ],
     "spheres": [
       "topology"
@@ -2472,7 +2472,7 @@
     "date": "2026-09-04",
     "week": "2026-08-31",
     "month": "2026-09",
-    "shipped": "Shipped Doomstadt v0.1.31 with supervisor control plane and Fleet\u2194RedZone navigation",
+    "shipped": "Shipped Doomstadt v0.1.31 with supervisor control plane and Fleet↔RedZone navigation",
     "impact": "keyboard-driven fleet status switching without terminal multiplexer detours.",
     "repos": [
       "Doomstadt"
@@ -2598,10 +2598,10 @@
     "date": "2026-09-06",
     "week": "2026-08-31",
     "month": "2026-09",
-    "shipped": "Decommissioned gstack and unified browser tooling on Bifr\u00f6st/gna Playwright",
+    "shipped": "Decommissioned gstack and unified browser tooling on Bifröst/gna Playwright",
     "impact": "eliminated 1.1 GB of unmaintained dependencies and established reliable local browser automation.",
     "repos": [
-      "Bifr\u00f6st"
+      "Bifröst"
     ],
     "spheres": [
       "execution"
@@ -2834,11 +2834,11 @@
     "date": "2026-09-10",
     "week": "2026-09-07",
     "month": "2026-09",
-    "shipped": "Implemented Erwin living substrate runtime, M\u00edmir compiler, and V\u00f3r Immutable Geological Evidence Ledger",
-    "impact": "gave the conversational assistant persistent, self-evolving long-term memory where every learned fact is Merkle-anchored to immutable source evidence (`V\u00f3r`) rather than hallucinated from vector similarity.",
+    "shipped": "Implemented Erwin living substrate runtime, Mímir compiler, and Vór Immutable Geological Evidence Ledger",
+    "impact": "gave the conversational assistant persistent, self-evolving long-term memory where every learned fact is Merkle-anchored to immutable source evidence (`Vór`) rather than hallucinated from vector similarity.",
     "repos": [
       "Erwin",
-      "M\u00edmir"
+      "Mímir"
     ],
     "spheres": [
       "voice",
@@ -2847,13 +2847,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Created Erwin Living Substrate & V\u00f3r Geological Ledger",
-        "short": "Erwin & V\u00f3r Ledger",
+        "title": "Created Erwin Living Substrate & Vór Geological Ledger",
+        "short": "Erwin & Vór Ledger",
         "kind": "invention"
       }
     ],
-    "milestoneTitle": "Created Erwin Living Substrate & V\u00f3r Geological Ledger",
-    "milestoneShort": "Erwin & V\u00f3r Ledger",
+    "milestoneTitle": "Created Erwin Living Substrate & Vór Geological Ledger",
+    "milestoneShort": "Erwin & Vór Ledger",
     "milestoneKind": "invention"
   },
   {
@@ -2861,10 +2861,10 @@
     "date": "2026-09-10",
     "week": "2026-09-07",
     "month": "2026-09",
-    "shipped": "Scaffolded Runestack UI with Gullveig layout and Zod M\u00edmir workflow engine",
-    "impact": "let operators visually inspect, validate, and govern M\u00edmir agent workflows in the browser before deploying them to the cluster.",
+    "shipped": "Scaffolded Runestack UI with Gullveig layout and Zod Mímir workflow engine",
+    "impact": "let operators visually inspect, validate, and govern Mímir agent workflows in the browser before deploying them to the cluster.",
     "repos": [
-      "M\u00edmir",
+      "Mímir",
       "Gullveig",
       "Runestack MIS"
     ],
@@ -2959,10 +2959,10 @@
     "date": "2026-09-11",
     "week": "2026-09-07",
     "month": "2026-09",
-    "shipped": "Landed CCC M\u00edmir v0.7.0 workflow engine and SurrealDB multi-model pipeline (ADR-0001 accepted)",
-    "impact": "unified fragmented relational tables, graph edges, and transcripts into a single M\u00edmir-governed SurrealDB multi-model intelligence pipeline.",
+    "shipped": "Landed CCC Mímir v0.7.0 workflow engine and SurrealDB multi-model pipeline (ADR-0001 accepted)",
+    "impact": "unified fragmented relational tables, graph edges, and transcripts into a single Mímir-governed SurrealDB multi-model intelligence pipeline.",
     "repos": [
-      "M\u00edmir",
+      "Mímir",
       "Runestack MIS"
     ],
     "spheres": [
@@ -2973,12 +2973,12 @@
     "milestones": [
       {
         "title": "Ratified Customer Intelligence Architecture (ADR-0001)",
-        "short": "M\u00edmir CCC Engine",
+        "short": "Mímir CCC Engine",
         "kind": "invention"
       }
     ],
     "milestoneTitle": "Ratified Customer Intelligence Architecture (ADR-0001)",
-    "milestoneShort": "M\u00edmir CCC Engine",
+    "milestoneShort": "Mímir CCC Engine",
     "milestoneKind": "invention"
   },
   {
@@ -3100,10 +3100,10 @@
     "date": "2026-09-14",
     "week": "2026-09-14",
     "month": "2026-09",
-    "shipped": "Ratified M\u00edmir Grammar v0.7.1 and declared ViewSpec widget property contracts",
+    "shipped": "Ratified Mímir Grammar v0.7.1 and declared ViewSpec widget property contracts",
     "impact": "eliminated bespoke frontend glue code and ungrounded LLM prose by compiling a single closed-world predicate calculus directly into both verified state transitions and typed UI widgets.",
     "repos": [
-      "M\u00edmir"
+      "Mímir"
     ],
     "spheres": [
       "topology"
@@ -3111,13 +3111,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Ratified M\u00edmir ViewSpec Semantic Contracts",
-        "short": "M\u00edmir ViewSpec",
+        "title": "Ratified Mímir ViewSpec Semantic Contracts",
+        "short": "Mímir ViewSpec",
         "kind": "invention"
       }
     ],
-    "milestoneTitle": "Ratified M\u00edmir ViewSpec Semantic Contracts",
-    "milestoneShort": "M\u00edmir ViewSpec",
+    "milestoneTitle": "Ratified Mímir ViewSpec Semantic Contracts",
+    "milestoneShort": "Mímir ViewSpec",
     "milestoneKind": "invention"
   },
   {
@@ -3436,7 +3436,7 @@
     "shipped": "Prototyped expressive custom voice persona with ElevenLabs custom voice and Fenrir LLM pipeline",
     "impact": "proved full-duplex, zero-wake-word conversational turn-taking combining local LLM reasoning with expressive custom voice synthesis.",
     "repos": [
-      "M\u0153\u00f0r",
+      "Mœðr",
       "Fenrir"
     ],
     "spheres": [
@@ -3628,7 +3628,7 @@
     "shipped": "Optimized custom voice persona synthesis pipeline (ElevenLabs Turbo v2.5, CFG 1.2, managed daemon supervision, regional transit domain corpus)",
     "impact": "expressive regional timbre, zero latency stalls, and natural conversational cadence.",
     "repos": [
-      "M\u0153\u00f0r"
+      "Mœðr"
     ],
     "spheres": [
       "voice"
@@ -3688,7 +3688,7 @@
     "impact": "replaced dozens of scattered terminal windows with a single native macOS OLED flight deck streaming live PTY muxes, fleet health, and decision dockets at 60fps.",
     "repos": [
       "Doomstadt",
-      "Bifr\u00f6st"
+      "Bifröst"
     ],
     "spheres": [
       "execution"
@@ -3785,7 +3785,7 @@
     "week": "2026-09-21",
     "month": "2026-09",
     "shipped": "Designed Universal System Epoch (USE) Stratum 1, Galileo OSNMA, NetHSM & Immutable Agent Ledger architecture",
-    "impact": "made NTP spoofing and retroactive audit-log tampering physically impossible\u2014anchoring every agent deed to sub-microsecond GNSS PPS hardware clocks, cryptographic Galileo OSNMA satellite navigation signatures, NetHSM Ed25519 receipts, and deterministic NATS JetStream Merkle replay.",
+    "impact": "made NTP spoofing and retroactive audit-log tampering physically impossible—anchoring every agent deed to sub-microsecond GNSS PPS hardware clocks, cryptographic Galileo OSNMA satellite navigation signatures, NetHSM Ed25519 receipts, and deterministic NATS JetStream Merkle replay.",
     "repos": [
       "USE"
     ],
@@ -3834,10 +3834,10 @@
     "date": "2026-09-23",
     "week": "2026-09-21",
     "month": "2026-09",
-    "shipped": "Shipped M\u0153\u00f0r TOML personality profiles, REST API, Python SDK, CLI, and MCP server",
+    "shipped": "Shipped Mœðr TOML personality profiles, REST API, Python SDK, CLI, and MCP server",
     "impact": "reusable affective computing and emotional state engine across agent personas.",
     "repos": [
-      "M\u0153\u00f0r"
+      "Mœðr"
     ],
     "spheres": [
       "voice"
@@ -4124,7 +4124,7 @@
     "week": "2026-09-28",
     "month": "2026-09",
     "shipped": "Authored formal architectural specification for The Yggdrasil Attributable Runtime Engine",
-    "impact": "made it structurally impossible for an AI agent to grant itself permissions or alter its own audit log\u2014splitting declaration (Git), execution (Runtime), retention (Ledger), and notarization (Public Ledger) across a Four-Authority Architecture.",
+    "impact": "made it structurally impossible for an AI agent to grant itself permissions or alter its own audit log—splitting declaration (Git), execution (Runtime), retention (Ledger), and notarization (Public Ledger) across a Four-Authority Architecture.",
     "repos": [
       "Yggdrasil"
     ],
@@ -4174,7 +4174,7 @@
     "week": "2026-09-28",
     "month": "2026-09",
     "shipped": "Published The Sovereign Identity Standard Whitepaper",
-    "impact": "unified human operators and autonomous AI agents under one cryptographic identity hierarchy\u2014combining hardware FIDO2 passkeys, 4-tier X.509 PKI, and kernel-level POSIX LDAPv3 UIDs beyond Okta, JumpCloud, or Entra ID.",
+    "impact": "unified human operators and autonomous AI agents under one cryptographic identity hierarchy—combining hardware FIDO2 passkeys, 4-tier X.509 PKI, and kernel-level POSIX LDAPv3 UIDs beyond Okta, JumpCloud, or Entra ID.",
     "repos": [
       "Kanidm",
       "Frigg"
@@ -4307,7 +4307,7 @@
     "shipped": "Deployed Bifrost Postgres backup PrometheusRule alert via Argo CD",
     "impact": "proactive monitoring and alerting for database snapshot failures.",
     "repos": [
-      "Bifr\u00f6st",
+      "Bifröst",
       "Vidar"
     ],
     "spheres": [
@@ -4410,7 +4410,7 @@
     "impact": "aligned persona runtime with Qwen3.6 on Fenrir, sovereign Qwen3-TTS, and canonical DNS naming.",
     "repos": [
       "Qwen3-TTS",
-      "M\u0153\u00f0r",
+      "Mœðr",
       "Fenrir"
     ],
     "spheres": [
@@ -4469,7 +4469,7 @@
     "impact": "enabled dynamic voice persona adaptation without daemon restarts.",
     "repos": [
       "Qwen3-TTS",
-      "M\u0153\u00f0r",
+      "Mœðr",
       "Puter"
     ],
     "spheres": [
@@ -4572,8 +4572,8 @@
     "date": "2026-10-08",
     "week": "2026-10-05",
     "month": "2026-10",
-    "shipped": "Implemented DIS 1.8 grammar extensions (G1\u2013G5: Epistemic Observation `KNOW` vs `BE`, Bounded Capability Leases `HAVE`/Varar, Thermodynamic Mortalities/Decays, Disagreement Matrices, Substrate-Independent Multi-Vendor Interchangeability) and overhauled 4 enterprise reference dossiers (Epic/Cerner/MEDITECH, FIS/Fiserv/Guidewire, ServiceNow/SailPoint/SAP, Workday/PeopleSoft)",
-    "impact": "made enterprise agent policies portable across Epic, ServiceNow, SAP, and Workday with 196 automated RDF/SHACL conformance proofs (100% green)\u2014separating what an agent *knows* (`KNOW`), *is* (`BE`), and *is leased to do* (`HAVE`) with built-in TTL decay.",
+    "shipped": "Implemented DIS 1.8 grammar extensions (G1–G5: Epistemic Observation `KNOW` vs `BE`, Bounded Capability Leases `HAVE`/Varar, Thermodynamic Mortalities/Decays, Disagreement Matrices, Substrate-Independent Multi-Vendor Interchangeability) and overhauled 4 enterprise reference dossiers (Epic/Cerner/MEDITECH, FIS/Fiserv/Guidewire, ServiceNow/SailPoint/SAP, Workday/PeopleSoft)",
+    "impact": "made enterprise agent policies portable across Epic, ServiceNow, SAP, and Workday with 196 automated RDF/SHACL conformance proofs (100% green)—separating what an agent *knows* (`KNOW`), *is* (`BE`), and *is leased to do* (`HAVE`) with built-in TTL decay.",
     "repos": [
       "Yggdrasil",
       "DIS"
@@ -4599,7 +4599,7 @@
     "week": "2026-10-05",
     "month": "2026-10",
     "shipped": "Overhauled `domainintelligenceschema.org` landing page and technical documentation hub with 5-second declarative pitch, 3-rail interactive engine (Any Channel In",
-    "impact": "Governed Triplet \u2192 Any Substrate Out), and comprehensive W3C RDF/SHACL guide \u2192 modernized public standard surface for v1.8.0 release.",
+    "impact": "Governed Triplet → Any Substrate Out), and comprehensive W3C RDF/SHACL guide → modernized public standard surface for v1.8.0 release.",
     "repos": [
       "Yggdrasil"
     ],
@@ -4760,7 +4760,7 @@
     "shipped": "Ratified ADR-Tyr-Asynchronous-Outcome-Verification",
     "impact": "established out-of-band judgment architecture separating non-blocking execution receipts from cryptographic Merkle disclosure proofs with zero re-execution and zero PII exposure.",
     "repos": [
-      "T\u00fdr"
+      "Týr"
     ],
     "spheres": [
       "execution"
@@ -4768,13 +4768,13 @@
     "isMilestone": true,
     "milestones": [
       {
-        "title": "Ratified T\u00fdr Outcome Verification Standard (ADR-Tyr)",
-        "short": "T\u00fdr Verification Standard",
+        "title": "Ratified Týr Outcome Verification Standard (ADR-Tyr)",
+        "short": "Týr Verification Standard",
         "kind": "doctrine"
       }
     ],
-    "milestoneTitle": "Ratified T\u00fdr Outcome Verification Standard (ADR-Tyr)",
-    "milestoneShort": "T\u00fdr Verification Standard",
+    "milestoneTitle": "Ratified Týr Outcome Verification Standard (ADR-Tyr)",
+    "milestoneShort": "Týr Verification Standard",
     "milestoneKind": "doctrine"
   },
   {
@@ -4782,7 +4782,7 @@
     "date": "2026-10-09",
     "week": "2026-10-05",
     "month": "2026-10",
-    "shipped": "Rebuilt Celestial Realm starmap in Photon with 6 structural content archetypes (pulsar beacons, orbital dumbbells, crystallographic complexes, toroidal singlets, fibrils, prose folds) and \u00c5ngstrom D-Scan tactical HUD",
+    "shipped": "Rebuilt Celestial Realm starmap in Photon with 6 structural content archetypes (pulsar beacons, orbital dumbbells, crystallographic complexes, toroidal singlets, fibrils, prose folds) and Ångstrom D-Scan tactical HUD",
     "impact": "replaced flat 2D bubble graphs with an organic 3D spatial flight deck for navigating documents and agent worktrees.",
     "repos": [
       "Doomstadt",
@@ -4804,7 +4804,7 @@
     "date": "2026-10-10",
     "week": "2026-10-05",
     "month": "2026-10",
-    "shipped": "Authored and unified *The Sovereign Computing Canon (Volumes 00\u201316 & Appendix)* (*The Accidental Supergraph*, *The Grand Architecture*, *The Cube Protocol*, *The Protein Made of Bees*, *ADR-SPACESHIP*, *Odin OS Silicon Interlock*, *The Four Nouns & Agent Mass Theory*, and *The Post-Forge Substrate & Compensatory Scaffolding Theorem*)",
+    "shipped": "Authored and unified *The Sovereign Computing Canon (Volumes 00–16 & Appendix)* (*The Accidental Supergraph*, *The Grand Architecture*, *The Cube Protocol*, *The Protein Made of Bees*, *ADR-SPACESHIP*, *Odin OS Silicon Interlock*, *The Four Nouns & Agent Mass Theory*, and *The Post-Forge Substrate & Compensatory Scaffolding Theorem*)",
     "impact": "synthesized the entire sovereign stack from metaphysics and universal grammar down to single-cycle memory wordline gating (`WE = 0`) and proved how a pure-Rust substrate collapses 12 categories of enterprise SaaS scar tissue ($\\Omega_{\\text{scaffold}} \\propto e^{\\alpha(N \\times M)}$).",
     "repos": [
       "Odin OS"
@@ -5038,7 +5038,7 @@
     "shipped": "Deployed Bifrost persistent browser profiles with Steel.dev on K3s and Postgres session store (`010_browser_persistent_profiles.sql`)",
     "impact": "enabled authenticated headless browser automation across Substack, LinkedIn, and external platforms without storing raw credentials.",
     "repos": [
-      "Bifr\u00f6st",
+      "Bifröst",
       "Vidar",
       "Publishing"
     ],
@@ -5083,7 +5083,7 @@
     "week": "2026-10-19",
     "month": "2026-10",
     "shipped": "Engineered universal fleet-wide tmux visual identity and dynamic \"The Conn\" command-seat indicator across `agent-config` and Doomstadt",
-    "impact": "unified deterministic 12-color status bars (`slice \u00b7 title \u00b7 harness \u00b7 age`) across all agent harnesses with live supervisor seat highlighting.",
+    "impact": "unified deterministic 12-color status bars (`slice · title · harness · age`) across all agent harnesses with live supervisor seat highlighting.",
     "repos": [
       "Doomstadt",
       "Doom"
@@ -5225,7 +5225,7 @@
     "date": "2026-10-21",
     "week": "2026-10-19",
     "month": "2026-10",
-    "shipped": "Architected ADR-0016 (\"Taco Bell\" \u2014 The 7-Layer Dip KV Radix Permutation Engine) in Fenrir and Ullr (PR #2\u2013#5, #135)",
+    "shipped": "Architected ADR-0016 (\"Taco Bell\" — The 7-Layer Dip KV Radix Permutation Engine) in Fenrir and Ullr (PR #2–#5, #135)",
     "impact": "compressed ~50,000-token system and MCP tool-catalog prompts (~200 KB) into a 7-byte wire coordinate (`dip_key: [u8; 7]`), cutting multi-persona prefill latency from an 18-second cold stall to a 0.08ms zero-copy KV bitmask fork while keeping 30 full agent/persona/user permutations simultaneously warm in just 27% of GPU VRAM with zero cross-session persona bleed.",
     "repos": [
       "Ullr",
@@ -5251,7 +5251,7 @@
     "date": "2026-10-21",
     "week": "2026-10-19",
     "month": "2026-10",
-    "shipped": "Built Multi-Dimensional Social Hypergraph Engine and Warm-Intro Pathfinder in CCC / Runestack MIS (`v0.1.3`\u2013`v0.1.4`, PR #10\u2013#14, #78, #80)",
+    "shipped": "Built Multi-Dimensional Social Hypergraph Engine and Warm-Intro Pathfinder in CCC / Runestack MIS (`v0.1.3`–`v0.1.4`, PR #10–#14, #78, #80)",
     "impact": "turned 1,565 fragmented professional contacts and interaction logs into a live multi-hop relationship hypergraph that computes highest-trust warm-introduction paths in milliseconds with cryptographic provenance (`rav-cjson-v1` transition deeds) on every state change.",
     "repos": [
       "Yggdrasil",
@@ -5278,7 +5278,7 @@
     "date": "2026-10-22",
     "week": "2026-10-19",
     "month": "2026-10",
-    "shipped": "Shipped Runestack v0.1.0 Sovereign Runtime Daemon, `axiom-zero/v1` Iroh + Bao verified streaming transport mesh, and native DIS 1.7 compiler across Harbor OCI and Homebrew tap rails (PR #4\u2013#6)",
+    "shipped": "Shipped Runestack v0.1.0 Sovereign Runtime Daemon, `axiom-zero/v1` Iroh + Bao verified streaming transport mesh, and native DIS 1.7 compiler across Harbor OCI and Homebrew tap rails (PR #4–#6)",
     "impact": "eliminated unverified JSON glue and central broker bottlenecks by executing Yggdrasil workflow nets in native Rust over a peer-to-peer Iroh QUIC mesh that verifies Blake3 `.bao` Merkle slices at the byte level before streaming.",
     "repos": [
       "Yggdrasil",
@@ -5329,7 +5329,7 @@
     "date": "2026-10-22",
     "week": "2026-10-19",
     "month": "2026-10",
-    "shipped": "Engineered Photon Celestial Realm Particle States of Matter and Zero-Visual-Loss GPU `DataTexture` Batching (PR #16\u2013#20)",
+    "shipped": "Engineered Photon Celestial Realm Particle States of Matter and Zero-Visual-Loss GPU `DataTexture` Batching (PR #16–#20)",
     "impact": "collapsed thousands of per-node WebGL meshes into unified single-draw-call GPU `DataTexture` shaders paired with multi-threaded Rust Barnes-Hut physics, rendering multi-thousand-node 3D knowledge hypergraphs as interactive states of matter (crystal lattices, superfluids, quantum orbitals, plasma cores) at a locked 60fps with zero main-thread stalls.",
     "repos": [
       "Photon",
@@ -5355,7 +5355,7 @@
     "date": "2026-10-22",
     "week": "2026-10-19",
     "month": "2026-10",
-    "shipped": "Released Ullr `v0.1.31` & `v0.1.32` (builds `b540`, `b549`; PR #136\u2013#138, #79) with conversational clause hold and `pause_flush` cancellation on speech resume",
+    "shipped": "Released Ullr `v0.1.31` & `v0.1.32` (builds `b540`, `b549`; PR #136–#138, #79) with conversational clause hold and `pause_flush` cancellation on speech resume",
     "impact": "eliminated mid-thought voice interruptions across K3s and workstation runtimes.",
     "repos": [
       "Ullr",
@@ -5376,11 +5376,11 @@
     "date": "2026-10-29",
     "week": "2026-10-26",
     "month": "2026-10",
-    "shipped": "Hardened Ullr tool-gateway resilience with automatic local-tool fallback (`YAGER_TOOLS`) when Bifr\u00f6st MCP is unreachable and non-blocking observability initialization",
+    "shipped": "Hardened Ullr tool-gateway resilience with automatic local-tool fallback (`YAGER_TOOLS`) when Bifröst MCP is unreachable and non-blocking observability initialization",
     "impact": "guaranteed uninterrupted local agent execution during gateway or collector maintenance.",
     "repos": [
       "Ullr",
-      "Bifr\u00f6st"
+      "Bifröst"
     ],
     "spheres": [
       "execution",
@@ -5397,8 +5397,8 @@
     "date": "2026-11-02",
     "week": "2026-11-02",
     "month": "2026-11",
-    "shipped": "Shipped Ullr runtime resilience policy, shared circuit-breaker state notifiers, external dependency contracts, and `/status` + `/debug` diagnostics with degraded-mode TUI badges (Lanes 0\u20133)",
-    "impact": "kept the terminal agent runtime 100% usable when upstream LLM, memory, or tool gateways brown out\u2014automatically tripping circuit breakers, shifting to local fallback tools, and surfacing live degraded-mode telemetry in the HUD.",
+    "shipped": "Shipped Ullr runtime resilience policy, shared circuit-breaker state notifiers, external dependency contracts, and `/status` + `/debug` diagnostics with degraded-mode TUI badges (Lanes 0–3)",
+    "impact": "kept the terminal agent runtime 100% usable when upstream LLM, memory, or tool gateways brown out—automatically tripping circuit breakers, shifting to local fallback tools, and surfacing live degraded-mode telemetry in the HUD.",
     "repos": [
       "Ullr"
     ],
@@ -5455,7 +5455,7 @@
     "week": "2026-11-02",
     "month": "2026-11",
     "shipped": "Shipped the Odin OS sovereign capability microkernel with physical word-line gating plus an end-to-end Gemma 4",
-    "impact": "silicon verification suite (PR #1, #2) \u2192 moved action authorization from ambient process privilege to the hardware word-line boundary itself.",
+    "impact": "silicon verification suite (PR #1, #2) → moved action authorization from ambient process privilege to the hardware word-line boundary itself.",
     "repos": [
       "Odin OS"
     ],
@@ -5664,7 +5664,7 @@
     "date": "2026-11-14",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Completed the seven-phase Ratatoskr engine: Iroh QUIC mesh, Bao BLAKE3 out-of-order artifact chunking, consumer groups with dead-letter queues and log-version consistency, Varar capability leases, a native MCP engine, and an estate integration suite proving lost-acknowledgement idempotency and independent Merkle auditing (`b2`\u2013`b9`)",
+    "shipped": "Completed the seven-phase Ratatoskr engine: Iroh QUIC mesh, Bao BLAKE3 out-of-order artifact chunking, consumer groups with dead-letter queues and log-version consistency, Varar capability leases, a native MCP engine, and an estate integration suite proving lost-acknowledgement idempotency and independent Merkle auditing (`b2`–`b9`)",
     "impact": "demonstrated exactly-once effect delivery over a lossy peer mesh with execution-time authority checks rather than trust.",
     "repos": [
       "Ratatoskr"
@@ -5742,7 +5742,7 @@
     "date": "2026-11-17",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Delivered Ullr Harness Waves 2\u20139 in one arc: in-process file engine for `read_file`/glob/grep, daemon socket multiplexer with reconnect buffering, inline syntax diffs, EAT `@file` fuzzy completion (ADR-0017), autonomous leaf execution, a cross-session Muninn memory bridge, local TTFT and token-speed telemetry, and native Ghostty cursor/selection",
+    "shipped": "Delivered Ullr Harness Waves 2–9 in one arc: in-process file engine for `read_file`/glob/grep, daemon socket multiplexer with reconnect buffering, inline syntax diffs, EAT `@file` fuzzy completion (ADR-0017), autonomous leaf execution, a cross-session Muninn memory bridge, local TTFT and token-speed telemetry, and native Ghostty cursor/selection",
     "impact": "collapsed per-turn tool latency to in-process cost while giving the terminal agent durable memory and measurable inference speed.",
     "repos": [
       "Ullr",
@@ -5763,7 +5763,7 @@
     "date": "2026-11-17",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Shipped the Ratatoskr sovereign multi-crate engine and Iroh QUIC mesh across immutable builds `b1`\u2013`b10`, adding Barnowl L16 audio and MJPEG video adapters",
+    "shipped": "Shipped the Ratatoskr sovereign multi-crate engine and Iroh QUIC mesh across immutable builds `b1`–`b10`, adding Barnowl L16 audio and MJPEG video adapters",
     "impact": "delivered a complete local-first message and media substrate as a versioned, reproducible build.",
     "repos": [
       "Ratatoskr"
@@ -5782,7 +5782,7 @@
     "date": "2026-11-17",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Delivered Gullveig Waves 1\u20135: sovereign core with dynamic census discovery, Ratatoskr Iroh-QUIC mesh transport, a dual MCP server, a Tauri v2 + Svelte 5 desktop cockpit with estate-wide mesh telemetry, and a continuous multi-platform release rail (ADR-0007)",
+    "shipped": "Delivered Gullveig Waves 1–5: sovereign core with dynamic census discovery, Ratatoskr Iroh-QUIC mesh transport, a dual MCP server, a Tauri v2 + Svelte 5 desktop cockpit with estate-wide mesh telemetry, and a continuous multi-platform release rail (ADR-0007)",
     "impact": "unified multi-host process orchestration, container supervision, and agent mesh access in one operations cockpit shipped through the build-once release doctrine.",
     "repos": [
       "Ratatoskr",
@@ -5803,7 +5803,7 @@
     "date": "2026-11-17",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Released Photon `v0.2.0` \"Phase 1 Sovereign Flightdeck\" with a native Gantt timeline engine, a universal code environment (Ruff linting, Git diff gutter, VS Code-style sidebar views), agent context-window clamping for local llama.cpp, and forensic cards with PDF export (PR #25\u2013#29)",
+    "shipped": "Released Photon `v0.2.0` \"Phase 1 Sovereign Flightdeck\" with a native Gantt timeline engine, a universal code environment (Ruff linting, Git diff gutter, VS Code-style sidebar views), agent context-window clamping for local llama.cpp, and forensic cards with PDF export (PR #25–#29)",
     "impact": "elevated the markdown notebook into a project-and-code workbench that runs entirely against local models.",
     "repos": [
       "Photon"
@@ -5903,7 +5903,7 @@
     "week": "2026-11-16",
     "month": "2026-11",
     "shipped": "Added Photon's Welcome Experience v2 \"First Light\" star-rise splash, bundled onboarding document, Help",
-    "impact": "View Introduction, and a unified OLED black glass theme (PR #34, #35) \u2192 gave a first-run install one deterministic entry point instead of an empty editor.",
+    "impact": "View Introduction, and a unified OLED black glass theme (PR #34, #35) → gave a first-run install one deterministic entry point instead of an empty editor.",
     "repos": [
       "Photon"
     ],
@@ -5921,7 +5921,7 @@
     "date": "2026-11-18",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Migrated the Ullr Harness to brokerless pub/sub (Waves 10\u201312): async-NATS removal, Ratatoskr outbox, unified socket consolidation, sovereign worktree subagents, and repository code intelligence",
+    "shipped": "Migrated the Ullr Harness to brokerless pub/sub (Waves 10–12): async-NATS removal, Ratatoskr outbox, unified socket consolidation, sovereign worktree subagents, and repository code intelligence",
     "impact": "removed the last external message broker from the agent runtime and let each lane operate in an isolated worktree.",
     "repos": [
       "Ullr",
@@ -5983,7 +5983,7 @@
     "date": "2026-11-19",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Shipped Photon engine-native HTML, SVG, CSV, tree, diff, and media renderers with pure-Rust `.mdp`/`.age` document encryption and a Preferences-managed key surface (PR #31\u2013#33)",
+    "shipped": "Shipped Photon engine-native HTML, SVG, CSV, tree, diff, and media renderers with pure-Rust `.mdp`/`.age` document encryption and a Preferences-managed key surface (PR #31–#33)",
     "impact": "rendered rich artifacts in-engine with no embedded browser, and let encrypted notes be edited without leaving the app.",
     "repos": [
       "Photon"
@@ -6002,7 +6002,7 @@
     "date": "2026-11-19",
     "week": "2026-11-16",
     "month": "2026-11",
-    "shipped": "Ported the hardened Yggdrasil flow engine to main across Tiers 1\u20133C: path-traversal and auth hardening, semaphore isolation with digest envelopes, barrier cancellation, circuit breakers with budgets, sandboxed WASM, pluggable enterprise traits, live deed streaming, durable human-in-the-loop checkpoint and resume, and a native local-model action tier",
+    "shipped": "Ported the hardened Yggdrasil flow engine to main across Tiers 1–3C: path-traversal and auth hardening, semaphore isolation with digest envelopes, barrier cancellation, circuit breakers with budgets, sandboxed WASM, pluggable enterprise traits, live deed streaming, durable human-in-the-loop checkpoint and resume, and a native local-model action tier",
     "impact": "made governed workflow execution safe against hostile input and resumable across human approvals.",
     "repos": [
       "Ehwaz",
@@ -6101,7 +6101,7 @@
     "week": "2026-11-16",
     "month": "2026-11",
     "shipped": "Ratified the Sovereign Computing Stack invention disclosure (`v0.5`, 47 claim families) mapping reduction to practice across Odin OS, Git-Ontic-Trace, Photon/MDE, Ullr, Ratatoskr, RDOM, and checkout-occupancy fencing",
-    "impact": "converted a year of shipped architecture into a dated, prior-art-mapped portfolio with an explicit 2027-10-20 \u00a7 102(b)(1) grace-period boundary.",
+    "impact": "converted a year of shipped architecture into a dated, prior-art-mapped portfolio with an explicit 2027-10-20 § 102(b)(1) grace-period boundary.",
     "repos": [
       "Ullr",
       "Ratatoskr",
@@ -6128,7 +6128,7 @@
     "week": "2026-11-23",
     "month": "2026-11",
     "shipped": "Released `@ravenhelm/ratatoskr-svelte` `v0.1.0` and `v0.1.1` on sovereign npm with binary `RATA` (`0x52415441`) wire protocol, `FastDeedHeader` lazy hex conversion, 4 KiB CSPRNG pool, and adaptive microtask burst coalescing (`WireOp.Batch`; PR #1, #2)",
-    "impact": "pushed pipelined RPC burst throughput to 337,722 ops/sec (17.61\u00d7 vs REST, 2.12\u00d7 vs raw WebSocket) and cut 16 KB binary payload frames by 4\u00d7 while achieving 16,881 ops/sec streaming.",
+    "impact": "pushed pipelined RPC burst throughput to 337,722 ops/sec (17.61× vs REST, 2.12× vs raw WebSocket) and cut 16 KB binary payload frames by 4× while achieving 16,881 ops/sec streaming.",
     "repos": [
       "Ratatoskr"
     ],
@@ -6154,7 +6154,7 @@
     "week": "2026-11-23",
     "month": "2026-11",
     "shipped": "Shipped Ullr Wave 13 Agent Client Protocol (ACP) sovereign IDE adapter, zero-allocation transport scratch buffering, adaptive burst coalescing, and sub-10ns `EpochCancellationBarrier` instant cancellation (`ullr acp`, PR #157, #158)",
-    "impact": "enabled zero-context-waste IDE integration for DeepAI Code and Zed, cutting token serialization overhead to 1.81 \u00b5s/frame and proving 21.67 \u00b5s cancellation roundtrips with Git Ontic Trace (`got v0.1.0`) execution receipts synchronized to sovereign Git CAS.",
+    "impact": "enabled zero-context-waste IDE integration for DeepAI Code and Zed, cutting token serialization overhead to 1.81 µs/frame and proving 21.67 µs cancellation roundtrips with Git Ontic Trace (`got v0.1.0`) execution receipts synchronized to sovereign Git CAS.",
     "repos": [
       "Ullr"
     ],
@@ -6179,8 +6179,8 @@
     "date": "2026-11-23",
     "week": "2026-11-23",
     "month": "2026-11",
-    "shipped": "Hardened EAT substrate with Unicode char-boundary safe ADR scanning, scope-wide single-query relation collapse, multi-process SurrealKV reader lock backoff retry, and 8 composite secondary occurrence indexes (`v0.1.1`, PR #2, ADR-0002)",
-    "impact": "cut `eat prime` on `yager` from 35.3s to 0.39s (90.5\u00d7 speedup), eliminated parallel agent dispatch aborts, and enabled sub-millisecond paginated filesystem queries across 120k+ occurrences without table scans.",
+    "shipped": "Fixed EAT ingest against Unicode char boundaries — ADR numbers were detected by byte prefix and panicked on combining accents — shared the Unicode-safe check across the indexer, and wrote ADR-0002's retrieval and authority halves (`v0.1.1`, PR #2)",
+    "impact": "made ADR scanning safe on non-ASCII paths and put the retrieval contract in the repo instead of in a conversation.",
     "repos": [
       "EAT"
     ],
@@ -6199,7 +6199,7 @@
     "week": "2026-11-23",
     "month": "2026-11",
     "shipped": "Shipped Photon EAT zero-copy Cap'n Proto wire serialization and content-addressed Wasmtime execution memoization (`51cee49`, Photon)",
-    "impact": "dropped deterministic execution lookup latency from 15.9ms to 215.8 \u00b5s (73.9\u00d7 speedup) while establishing 14,709 entities/sec silicon coordinate ingestion and 9,753 traversals/sec 2-hop hyperedge graph traversal.",
+    "impact": "dropped deterministic execution lookup latency from 15.9ms to 215.8 µs (73.9× speedup) while establishing 14,709 entities/sec silicon coordinate ingestion and 9,753 traversals/sec 2-hop hyperedge graph traversal.",
     "repos": [
       "Photon",
       "EAT"
@@ -6240,6 +6240,528 @@
     ],
     "milestoneTitle": "Estate Performance Improvements & Benchmark Catalog",
     "milestoneShort": "Performance Catalog",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-296",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Landed an interactive `/shipped` capability timeline behind the nwalker.cc static export, carrying the continuum's editorial system onto the site's own route (nwalker.cc PR #42)",
+    "impact": "gave the same dated record a second public surface with a `/shipped` smoke check in CI.",
+    "repos": [
+      "Publishing"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Second Public Evidence Surface",
+        "short": "Shipped Timeline",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Second Public Evidence Surface",
+    "milestoneShort": "Shipped Timeline",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-297",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Rebuilt EAT retrieval as a ranked read plane: persisted postings so rung-3 never re-reads the corpus, a scope-anchored pre-ranking Read gate, per-scope parallel scoring, a retrieval purity dial with offset postings and traverse-ahead closure, markdown heading indexing at ingest, and rung-4 mesh retrieval on an explicit trigger override that no longer waits for relay assignment",
+    "impact": "cut repeated catalog scans out of every query and let one invocation rank local and mesh results on the same contract.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-298",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Extracted the EAT scoring core behind a frozen 24-query golden and recorded the S0 refactor's cost on the 653k catalog",
+    "impact": "made relevance a measurable contract with a regression baseline before the index work started, instead of a behaviour discovered after it.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-299",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Shipped `ratatoskrd` as a resident peer daemon: persistent Ed25519 node identity, TOML config with a pinned peer admission table, socket claim plus `sd_notify` lifecycle, and a UID-to-subject gate on the Unix socket, with launchd/systemd packaging and mesh-peering runbooks (38 unit + 5 lifecycle tests)",
+    "impact": "gave the mesh a long-lived, identity-bearing peer that starts under the OS supervisor instead of a foreground process.",
+    "repos": [
+      "Ratatoskr"
+    ],
+    "spheres": [
+      "execution",
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-300",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Gave the Gullveig cockpit k0s visibility, a `config.toml` loader, and tailnet host discovery",
+    "impact": "surfaced the Fleet, SPIRE, Keycloak and Kvasir workloads next to process-compose and Docker, and resolved estate hosts from the Tailscale peer table instead of a stale emergency roster showing zero services.",
+    "repos": [
+      "Gullveig"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-301",
+    "date": "2026-11-25",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Fixed Fenrir-Reason saturation handling and OpenAI compatibility and wrote the inference gateway roadmap",
+    "impact": "queued up to 120s for a worker slot instead of answering 503, returned a single `chat.completion` object when `stream` is omitted, and sequenced the six gaps that stand between the daemon and fronting multiple consumers.",
+    "repos": [
+      "Fenrir"
+    ],
+    "spheres": [
+      "execution"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-302",
+    "date": "2026-11-26",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Checked in the OpenBao PKI/policy plane and the SPIRE CA decision as code, with a `reconcile.sh --check` mode executed read-only against the live cluster at zero drift (PR #77)",
+    "impact": "turned a 2026-11-25 directory loss that had to be re-derived from a live container — three PKI roles, five policies, two AppRole shapes — into a checkout.",
+    "repos": [
+      "Ravenhelm Core"
+    ],
+    "spheres": [
+      "identity",
+      "platform"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "OpenBao PKI & Policy Plane as Code",
+        "short": "OpenBao Plane as Code",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "OpenBao PKI & Policy Plane as Code",
+    "milestoneShort": "OpenBao Plane as Code",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-303",
+    "date": "2026-11-26",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Added OpenBao seal-state alerting on the only signal that means sealed (503 for 2m) probed through blackbox, removed an ICMP target that had never resolved from inside the container, and adopted the live Prometheus/Alertmanager/Grafana config with offline hosts quarantined (PR #77, #78)",
+    "impact": "made an unsealable vault a page instead of an outage, and made the repo describe what is actually deployed.",
+    "repos": [
+      "Ravenhelm Core"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-304",
+    "date": "2026-11-26",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Landed the EAT compiled read plane behind `eat image` and `search --image`, hardened it for publish and freshness, bound image edges to the scope that minted them, and searched local and remote substrates in one invocation while serving without a relay",
+    "impact": "made the index a distributable artifact with provenance instead of a per-machine cache.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-305",
+    "date": "2026-11-26",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Shipped Photon chart cards with one shared cell header across every card type, moved macOS notarization into the signed build wrapper, and repointed release CI at the live forge host",
+    "impact": "consistent evidence cards in every view and a build that is notarized where it is packaged.",
+    "repos": [
+      "Photon"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-306",
+    "date": "2026-11-27",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Corrected the product identity from an inherited codename to Photon across window title, settings defaults and save-gate rule ids, and stopped a default sync pointing at a retired repository redirect",
+    "impact": "a first-run install now names and syncs to the repository that actually exists.",
+    "repos": [
+      "Photon"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-307",
+    "date": "2026-11-27",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Re-audited Photon's AGENTS ledger against live state, correcting false branch-protection and release claims and recording the superseded-status trap (PR #49)",
+    "impact": "the agent context now describes the repository as it is, including the newest-first status ordering that makes a green pull request look stuck.",
+    "repos": [
+      "Photon"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-308",
+    "date": "2026-11-28",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Implemented `bifrostd`, a sovereign Rust MCP daemon in four crates (`bifrostd`, `bifrost-spillway`, `bifrost-remote`, `bifrost-yggdrasil`) with Result Spillway output virtualization, TransitionDeed dispatch, an in-process MCP registry, a Yggdrasil gateway bridge, and Axum `/mcp` + SSE + stdio JSON-RPC (ADR-0011, ADR-0023)",
+    "impact": "replaced the gateway's interpreted runtime with a 9.14 MB-RSS daemon under a 10 MB target.",
+    "repos": [
+      "Bifröst"
+    ],
+    "spheres": [
+      "execution",
+      "platform"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Sovereign Rust MCP Daemon",
+        "short": "bifrostd",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Sovereign Rust MCP Daemon",
+    "milestoneShort": "bifrostd",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-309",
+    "date": "2026-11-28",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Optimized and hardened `bifrostd`: zero-copy `Bytes` deeds, a CSPRNG entropy pool with monotonic request ids, content-addressed Spillway dedup, a pre-serialized `tools/list` cache, k3s compatibility routes, bearer and `X-API-Key` perimeter auth, PEP nonce challenges, and Varar contract caller extraction into the deed header, with `.got` receipts asserting Merkle root and zero major page faults → 115 µs",
+    "impact": "22 µs spillway commits (5.24×), 6 MB peak RSS (−1 MB), 1.71× faster wall time, and the existing k3s callers kept working through the cutover.",
+    "repos": [
+      "Bifröst"
+    ],
+    "spheres": [
+      "execution",
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-310",
+    "date": "2026-11-28",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Overhauled the EAT compiled read plane hot path as Wave A",
+    "impact": "17 ms p50 at 109 MiB RSS on the 653k catalog.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-311",
+    "date": "2026-11-28",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Rebuilt Photon's celestial realm as a 3D-native workspace: Yggdrasil World Tree branching topology, a selection-anchored EVE D-Scan tactical grid, gossamer coronal flux arcades, a shader-prewarmed loading screen and a responsive HUD top bar on the Runestack UI Library, plus a multi-root workspace with resizable, collapsible explorer and EAT active tags",
+    "impact": "the notebook's graph became a navigable place rather than a diagram, and several roots can be open at once.",
+    "repos": [
+      "Photon",
+      "Runestack"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-312",
+    "date": "2026-11-28",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Aligned Project Factory's MCP surface with `bifrostd` and the MCP 2.0 invariants — stdio child-process execution, strict object schemas, Spillway virtualization, Varar lease decoding, a test suite covering schema, dispatch and health, and a re-rendered tool-surface matrix",
+    "impact": "new projects are generated through the same governed daemon the fleet runs on.",
+    "repos": [
+      "Project Factory"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-313",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Landed Sindri, the sovereign execution crucible: WASM chambers with fuel, an air-gap sanitizer that defuses role tokens, BiDi overrides and ANSI escapes, a BLAKE3 CAS with surgical `read`/`tail`/`grep` slicing, Landlock LSM fencing, WASI I/O streaming, and TransitionDeed lease binding, with ADR-0029 architecture benchmarks and `got` receipts",
+    "impact": "102.68 µs per sandboxed execution against 8.88 ms fork+exec (86.5×), 77.36 MB/s sanitizer throughput, 513,936 deeds/sec, and every adversarial injection directive defused into an inert token before a model sees it.",
+    "repos": [
+      "Sindri",
+      "Ullr"
+    ],
+    "spheres": [
+      "execution",
+      "platform"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Sindri Sovereign Execution Crucible",
+        "short": "Sindri Crucible",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Sindri Sovereign Execution Crucible",
+    "milestoneShort": "Sindri Crucible",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-314",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Shipped EAT Wave B `eat-image-v3`: succinct Elias-Fano postings, an FST term dictionary, SIMD-BP128 decoding, Roaring bitmaps and LZ4 block compression",
+    "impact": "the 653k-entry index runs at 230 MiB with 6 ms searches at 80 MiB RSS.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Succinct SIMD Retrieval Substrate",
+        "short": "eat-image-v3",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Succinct SIMD Retrieval Substrate",
+    "milestoneShort": "eat-image-v3",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-315",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Implemented EAT CPR Phase B5 incremental delta generations with tombstones and a `got` receipt, and added audio/video annotation ingest through `transcribe-cli` emitting Yggdrasil `DESCRIBES` hyperedges",
+    "impact": "index generations update by delta instead of rebuild, and recorded media becomes addressable evidence in the graph.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-316",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Wired `sindri-cas` and `sindri-wasm` into the Ullr/Yager tool pipeline cache and runner",
+    "impact": "every tool output becomes a content-addressed artifact the agent slices by line range instead of a context-window dump, and tool bodies run in a fenced WASM chamber.",
+    "repos": [
+      "Ullr",
+      "Sindri"
+    ],
+    "spheres": [
+      "execution"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-317",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Implemented `gnad`, a native Rust host tool daemon with Sindri chambers and CAS receipts, and wired `bifrostd` remote headless-browser dispatch to the sovereign-edge-hub Lightpanda CDP/MCP surface",
+    "impact": "host tools and remote browsers now execute under the same deed-and-receipt discipline as in-process tools.",
+    "repos": [
+      "Bifröst"
+    ],
+    "spheres": [
+      "execution",
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-318",
+    "date": "2026-11-29",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Authored Thor ADR-0003 superseding Ansible with Mjolnir capability deeds executed through Sindri",
+    "impact": "configuration convergence becomes a lease-bound, individually attested deed per host instead of an unattributable playbook run.",
+    "repos": [
+      "Thor",
+      "Sindri"
+    ],
+    "spheres": [
+      "identity",
+      "execution"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Mjolnir Capability Deeds Supersede Ansible",
+        "short": "Mjolnir Deeds",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Mjolnir Capability Deeds Supersede Ansible",
+    "milestoneShort": "Mjolnir Deeds",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-319",
+    "date": "2026-11-24",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Rebuilt the EAT storage plane: repo-scoped entity identity, a typed JSON contract, scope-wide single-query relation collapse, multi-process SurrealKV reader lock backoff, eight composite SurrealDB occurrence indexes, and `LocationFilter` pagination (PR #4)",
+    "impact": "cut `eat prime` on `yager` from 35.3s to 0.39s (90.5× speedup), removed the parallel agent dispatch aborts, and made paginated filesystem queries across 120k+ occurrences sub-millisecond without table scans.",
+    "repos": [
+      "EAT"
+    ],
+    "spheres": [
+      "topology"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-320",
+    "date": "2026-11-24",
+    "week": "2026-11-23",
+    "month": "2026-11",
+    "shipped": "Rebuilt the public Wins continuum as a component-driven Svelte 5 split-pane command center — live search, KPI badges, six-month heatmap, sphere filters, sticky month headers, and slide-over thesis and estate drawers, with design tokens aligned to nwalker.cc (`071b5ac`)",
+    "impact": "replaced a monolithic single-file layout with components and a compiled static distribution for GitHub Pages, so the dated record is searchable and filterable instead of one long scroll.",
+    "repos": [
+      "Publishing"
+    ],
+    "spheres": [
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
     "milestoneKind": "doctrine"
   }
 ]

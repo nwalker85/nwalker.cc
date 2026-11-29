@@ -5,7 +5,7 @@ import { ShippedClient, type ShipItem } from './ShippedClient'
 export const metadata: Metadata = {
   title: 'Shipped | Nathan Walker',
   description:
-    'Evidentiary record of 295 shipped capabilities across 198 sovereign engines between June and November 2026.',
+    'Evidentiary record of 320 shipped capabilities across 198 sovereign engines between June and November 2026.',
   alternates: {
     canonical: '/shipped',
   },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     url: '/shipped',
     title: 'Shipped — Evidentiary Record',
     description:
-      'Two hundred ninety-five attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines.',
+      'Three hundred twenty attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines.',
   },
 }
 
@@ -32,7 +32,7 @@ export default function ShippedPage() {
           Shipped
         </h1>
         <p className="text-[var(--text-secondary)] text-lg leading-relaxed mb-4">
-          Two hundred ninety-five attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines between June and November 2026.
+          Three hundred twenty attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines between June and November 2026.
         </p>
         <p className="text-[var(--text-muted)] text-sm leading-relaxed mb-8">
           Every entry represents production code landed to a default branch, verified in runtime, and governed by deterministic contracts. Filterable by technological sphere, architecture doctrine, and subsystem.

@@ -10,6 +10,7 @@
     "lint": "eslint",
     "tokens": "token-forge build -i tokens/nwalker-dark.yaml -o src/styles/tokens.css --color-format hex",
     "content:fetch": "bash scripts/fetch-published.sh",
+    "contributions:fetch": "node scripts/fetch-contributions.mjs",
     "contact:assets": "node scripts/build-contact-assets.mjs",
     "test": "vitest run",
     "test:watch": "vitest"

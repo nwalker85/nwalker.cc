@@ -21,13 +21,16 @@ describe('Shipped page', () => {
     expect(screen.getByText('Topology')).toBeTruthy()
   })
 
-  it('renders the delivery heatmap and isolates a clicked day', () => {
+  it('renders the 12-month contribution heatmap and isolates a shipped day', () => {
     render(<ShippedPage />)
     expect(screen.getByText('Delivery Heatmap')).toBeTruthy()
-    expect(screen.getByText(/123 active days/)).toBeTruthy()
-    expect(screen.getByText(/Jun–Nov 2026/)).toBeTruthy()
+    expect(screen.getByText('59,032')).toBeTruthy()
+    expect(screen.getByText(/contributions in the last year/)).toBeTruthy()
+    expect(screen.getByText(/20,953 GitHub · 38,079 Forgejo/)).toBeTruthy()
+    expect(screen.getByText('Contributions (12 mo)')).toBeTruthy()
+    expect(screen.getByText(/59,032 across GitHub and Forgejo/)).toBeTruthy()
 
-    const day = screen.getByRole('button', { name: 'November 24, 2026: 2 capabilities' })
+    const day = screen.getByRole('button', { name: /November 24, 2026/ })
     fireEvent.click(day)
     expect(screen.getByText(/Showing 2 of 320 capabilities/)).toBeTruthy()
 

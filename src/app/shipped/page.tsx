@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import shippedData from '@/data/shipped.json'
+import contributionsData from '@/data/contributions.json'
 import { ShippedClient, type ShipItem } from './ShippedClient'
+import type { ContributionData } from './ContributionHeatmap'
 
 export const metadata: Metadata = {
   title: 'Shipped | Nathan Walker',
@@ -39,7 +41,7 @@ export default function ShippedPage() {
         </p>
 
         {/* Client Interactive Controls & Stream */}
-        <ShippedClient ships={ships} />
+        <ShippedClient ships={ships} contributions={contributionsData as unknown as ContributionData} />
       </div>
     </main>
   )

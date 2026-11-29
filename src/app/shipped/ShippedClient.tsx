@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
-import { ContributionHeatmap } from './ContributionHeatmap'
+import { ContributionHeatmap, type ContributionData } from './ContributionHeatmap'
 
 export type ShipItem = {
   id: string
@@ -37,7 +37,7 @@ const MONTH_NAMES: Record<string, string> = {
   '2026-06': 'June 2026',
 }
 
-const METRICS = [
+const BASE_METRICS = [
   { label: 'Dated Ships', value: '320 capabilities delivered across 26 active weeks' },
   { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
   { label: 'Active Days', value: '123 working days with attributable verified ships' },
@@ -46,7 +46,15 @@ const METRICS = [
   { label: 'Longest Streak', value: '22 consecutive calendar days of continuous deployment' },
 ]
 
-export function ShippedClient({ ships }: { ships: ShipItem[] }) {
+const NUMBER = new Intl.NumberFormat('en-US')
+
+export function ShippedClient({
+  ships,
+  contributions,
+}: {
+  ships: ShipItem[]
+  contributions: ContributionData
+}) {
   const [search, setSearch] = useState('')
   const [selectedSphere, setSelectedSphere] = useState('all')
   const [milestonesOnly, setMilestonesOnly] = useState(false)
@@ -80,6 +88,20 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
     return selectedDate ? matched.filter((item) => item.date === selectedDate) : matched
   }, [matched, selectedDate])
 
+  const shippedDates = useMemo(() => Array.from(new Set(matched.map((item) => item.date))), [matched])
+
+  const metrics = useMemo(
+    () => [
+      BASE_METRICS[0],
+      {
+        label: 'Contributions (12 mo)',
+        value: `${NUMBER.format(contributions.totals.combined)} across GitHub and Forgejo`,
+      },
+      ...BASE_METRICS.slice(1),
+    ],
+    [contributions.totals.combined],
+  )
+
   // Group filtered items by month
   const groupedByMonth = useMemo(() => {
     const map = new Map<string, ShipItem[]>()
@@ -100,7 +122,7 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
           Delivery Metrics
         </p>
         <div className="space-y-3">
-          {METRICS.map((m) => (
+          {metrics.map((m) => (
             <div key={m.label} className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
               <span className="text-[var(--text-primary)] font-medium text-sm font-[family-name:var(--font-mono)] sm:w-[160px] shrink-0">
                 {m.label}
@@ -116,7 +138,8 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
       {/* Delivery Heatmap */}
       <section className="border-t border-[var(--edge)] pt-12">
         <ContributionHeatmap
-          ships={matched}
+          data={contributions}
+          shippedDates={shippedDates}
           selectedDate={selectedDate}
           onSelectDate={setSelectedDate}
         />

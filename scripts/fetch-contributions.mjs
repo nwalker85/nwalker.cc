@@ -254,6 +254,22 @@ async function main() {
     mirroredByDay.set(date, (mirroredByDay.get(date) || 0) + 1)
   }
 
+  // A mirrored commit can only be dropped from a day the Forgejo heatmap
+  // actually counted: days before its coverage (and days the bucket clamps to
+  // zero) carry no double count to remove. Track that so the arithmetic in the
+  // snapshot is checkable instead of a silent clamp.
+  let blocked = 0
+  let daysOutsideCalendar = 0
+  for (const [date, count] of mirroredByDay) {
+    const base = forgejo.get(date) || 0
+    if (base === 0) {
+      daysOutsideCalendar += 1
+      blocked += count
+      continue
+    }
+    if (count > base) blocked += count - base
+  }
+
   const days = {}
   const totals = { github: 0, forgejo: 0, combined: 0 }
 
@@ -275,6 +291,9 @@ async function main() {
     dedupe: {
       method: 'commit-sha',
       mirroredCommits: mirrored,
+      droppedSubtractions: mirrored - blocked,
+      blockedSubtractions: blocked,
+      mirroredDaysOutsideCalendar: daysOutsideCalendar,
       githubCommitsScanned: githubIndex.index.size,
       forgejoCommitsScanned: forgejoIndex.index.size,
       failedRepos: githubIndex.failed + forgejoIndex.failed,
@@ -284,8 +303,9 @@ async function main() {
 
   await writeFile(OUT, `${JSON.stringify(snapshot, null, 2)}\n`)
   console.error(
-    `dedupe: ${mirrored} mirrored commits dropped ` +
-      `(scanned github ${githubIndex.index.size}, forgejo ${forgejoIndex.index.size}, ` +
+    `dedupe: ${mirrored} mirrored commits found, ${mirrored - blocked} subtracted ` +
+      `(${blocked} outside the Forgejo heatmap, ${daysOutsideCalendar} such days; ` +
+      `scanned github ${githubIndex.index.size}, forgejo ${forgejoIndex.index.size}, ` +
       `failed repos ${snapshot.dedupe.failedRepos})`,
   )
   console.log(

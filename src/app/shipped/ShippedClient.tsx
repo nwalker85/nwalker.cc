@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
+import { ContributionHeatmap } from './ContributionHeatmap'
 
 export type ShipItem = {
   id: string
@@ -49,14 +50,16 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
   const [search, setSearch] = useState('')
   const [selectedSphere, setSelectedSphere] = useState('all')
   const [milestonesOnly, setMilestonesOnly] = useState(false)
+  const [selectedDate, setSelectedDate] = useState('')
 
   // Sort descending by date
   const sorted = useMemo(() => {
     return [...ships].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))
   }, [ships])
 
-  // Filter based on controls
-  const filtered = useMemo(() => {
+  // Filter based on controls (the heatmap plots this set, so it reflects the
+  // active search and sphere without collapsing to a single day)
+  const matched = useMemo(() => {
     const q = search.trim().toLowerCase()
     return sorted.filter((item) => {
       if (milestonesOnly && !item.isMilestone) return false
@@ -72,6 +75,10 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
       return true
     })
   }, [sorted, search, selectedSphere, milestonesOnly])
+
+  const filtered = useMemo(() => {
+    return selectedDate ? matched.filter((item) => item.date === selectedDate) : matched
+  }, [matched, selectedDate])
 
   // Group filtered items by month
   const groupedByMonth = useMemo(() => {
@@ -104,6 +111,15 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Delivery Heatmap */}
+      <section className="border-t border-[var(--edge)] pt-12">
+        <ContributionHeatmap
+          ships={matched}
+          selectedDate={selectedDate}
+          onSelectDate={setSelectedDate}
+        />
       </section>
 
       {/* Filter & Search Bar */}
@@ -169,14 +185,16 @@ export function ShippedClient({ ships }: { ships: ShipItem[] }) {
           <div className="flex items-center justify-between text-xs font-[family-name:var(--font-mono)] text-[var(--text-muted)] pt-2">
             <span>
               Showing {filtered.length} of {ships.length} capabilities
+              {selectedDate && <span className="text-[var(--text-secondary)]"> · {selectedDate}</span>}
             </span>
-            {(search || selectedSphere !== 'all' || milestonesOnly) && (
+            {(search || selectedSphere !== 'all' || milestonesOnly || selectedDate) && (
               <button
                 type="button"
                 onClick={() => {
                   setSearch('')
                   setSelectedSphere('all')
                   setMilestonesOnly(false)
+                  setSelectedDate('')
                 }}
                 className="text-[var(--primary-light)] hover:underline"
               >

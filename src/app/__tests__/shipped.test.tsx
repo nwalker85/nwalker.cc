@@ -21,6 +21,20 @@ describe('Shipped page', () => {
     expect(screen.getByText('Topology')).toBeTruthy()
   })
 
+  it('renders the delivery heatmap and isolates a clicked day', () => {
+    render(<ShippedPage />)
+    expect(screen.getByText('Delivery Heatmap')).toBeTruthy()
+    expect(screen.getByText(/123 active days/)).toBeTruthy()
+    expect(screen.getByText(/Jun–Nov 2026/)).toBeTruthy()
+
+    const day = screen.getByRole('button', { name: 'November 24, 2026: 2 capabilities' })
+    fireEvent.click(day)
+    expect(screen.getByText(/Showing 2 of 320 capabilities/)).toBeTruthy()
+
+    fireEvent.click(day)
+    expect(screen.getByText(/Showing 320 of 320 capabilities/)).toBeTruthy()
+  })
+
   it('filters results when searching', () => {
     render(<ShippedPage />)
     const input = screen.getByPlaceholderText(/Filter by capability/i)

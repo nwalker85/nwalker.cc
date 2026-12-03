@@ -29,6 +29,7 @@ const SPHERES = [
 ]
 
 const MONTH_NAMES: Record<string, string> = {
+  '2026-12': 'December 2026',
   '2026-11': 'November 2026',
   '2026-10': 'October 2026',
   '2026-09': 'September 2026',
@@ -38,9 +39,9 @@ const MONTH_NAMES: Record<string, string> = {
 }
 
 const BASE_METRICS = [
-  { label: 'Dated Ships', value: '320 capabilities delivered across 26 active weeks' },
+  { label: 'Dated Ships', value: '354 capabilities delivered across 27 active weeks' },
   { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
-  { label: 'Active Days', value: '123 working days with attributable verified ships' },
+  { label: 'Active Days', value: '125 working days with attributable verified ships' },
   { label: 'Doctrines', value: '79 architectural inventions and governance patterns' },
   { label: 'Peak Velocity', value: 'September 2026 (99 verified capability ships)' },
   { label: 'Longest Streak', value: '22 consecutive calendar days of continuous deployment' },

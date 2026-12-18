@@ -7456,5 +7456,81 @@
     "milestoneTitle": "",
     "milestoneShort": "",
     "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-355",
+    "date": "2026-12-18",
+    "week": "2026-12-14",
+    "month": "2026-12",
+    "shipped": "Fixed k0s embedded kubelet on hrafngud by adding spec.workerProfiles to /etc/k0s/k0s.yaml and correcting api.address from 10.10.20.10 to 10.62.10.164 → Kanidm (2/2), Keycloak (1/1), SPIRE server+agent (1/1) all running; k0s node Ready; pre-flight check passes at 24% free disk.",
+    "impact": "identity plane operational on hrafngud k0s; Kanidm, Keycloak, and SPIRE scheduling after DiskPressure cleared.",
+    "repos": [
+      "Kanidm",
+      "Keycloak",
+      "SPIRE",
+      "k0s"
+    ],
+    "spheres": [
+      "identity",
+      "platform"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Identity Plane Operational on Hrafngud k0s",
+        "short": "k0s kubelet + Kanidm/Keycloak/SPIRE Running",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "k0s kubelet + Kanidm/Keycloak/SPIRE Running",
+    "milestoneShort": "Identity Plane Running",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-356",
+    "date": "2026-12-18",
+    "week": "2026-12-14",
+    "month": "2026-12",
+    "shipped": "Resolved SPIRE port 8081 conflict: removed SPIRE server/agent from Docker Compose project pki (kept only step-ca), stopped Docker containers, deleted crashing k0s SPIRE pods which restarted cleanly → k0s SPIRE server + agent running via hostNetwork + hostPort.",
+    "impact": "SPIRE workload attestation now runs on k0s instead of conflicting with Docker Compose port binding.",
+    "repos": [
+      "SPIRE",
+      "k0s"
+    ],
+    "spheres": [
+      "identity",
+      "platform"
+    ],
+    "isMilestone": false,
+    "milestones": [],
+    "milestoneTitle": "",
+    "milestoneShort": "",
+    "milestoneKind": "doctrine"
+  },
+  {
+    "id": "win-357",
+    "date": "2026-12-18",
+    "week": "2026-12-14",
+    "month": "2026-12",
+    "shipped": "Published Sovereign Computing Canon Vol. 29 (implementation record) and Vol. 30 (supergraph identity pipeline spec: Kanidm→Keycloak→SPIRE→Forseti→Bifrost→Sindri→GOT→Tyr→Yggdrasil Replication, including Union Shop metaphor, four-signature Varar contract, Axiom Seven) to docs/130-sovereign-cannon/sovereign-canon/.",
+    "impact": "complete identity pipeline documented from directory to governed replication admission.",
+    "repos": [
+      "Sovereign Canon"
+    ],
+    "spheres": [
+      "doctrine",
+      "identity"
+    ],
+    "isMilestone": true,
+    "milestones": [
+      {
+        "title": "Sovereign Supergraph Identity Pipeline Documented",
+        "short": "Canon Vol. 29 & 30 Published",
+        "kind": "doctrine"
+      }
+    ],
+    "milestoneTitle": "Canon Vol. 29 & 30 Published",
+    "milestoneShort": "Identity Pipeline Documented",
+    "milestoneKind": "doctrine"
   }
 ]

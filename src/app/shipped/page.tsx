@@ -5,7 +5,6 @@ import { ShippedClient, type ShipItem } from './ShippedClient'
 import type { ContributionData } from './ContributionHeatmap'
 
 const ships = shippedData as ShipItem[]
-const activeWeeks = new Set(ships.map((item) => item.week))
 const monthNames: Record<string, string> = {
   '2026-06': 'June 2026',
   '2026-07': 'July 2026',

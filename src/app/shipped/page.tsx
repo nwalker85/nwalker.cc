@@ -7,7 +7,7 @@ import type { ContributionData } from './ContributionHeatmap'
 export const metadata: Metadata = {
   title: 'Shipped | Nathan Walker',
   description:
-    'Evidentiary record of 354 shipped capabilities across 198 sovereign engines between June and December 2026.',
+    'Evidentiary record of 480 shipped capabilities across 198 sovereign engines between June and December 2026.',
   alternates: {
     canonical: '/shipped',
   },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     url: '/shipped',
     title: 'Shipped — Evidentiary Record',
     description:
-      'Three hundred fifty-four attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines.',
+      'Four hundred eighty attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines.',
   },
 }
 
@@ -34,7 +34,7 @@ export default function ShippedPage() {
           Shipped
         </h1>
         <p className="text-[var(--text-secondary)] text-lg leading-relaxed mb-4">
-          Three hundred fifty-four attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines between June and December 2026.
+          Four hundred eighty attributable engineering capabilities delivered across one hundred ninety-eight sovereign engines between June and December 2026.
         </p>
         <p className="text-[var(--text-muted)] text-sm leading-relaxed mb-8">
           Every entry represents production code landed to a default branch, verified in runtime, and governed by deterministic contracts. Filterable by technological sphere, architecture doctrine, and subsystem.

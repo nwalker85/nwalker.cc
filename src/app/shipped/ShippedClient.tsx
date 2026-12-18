@@ -39,7 +39,7 @@ const MONTH_NAMES: Record<string, string> = {
 }
 
 const BASE_METRICS = [
-  { label: 'Dated Ships', value: '354 capabilities delivered across 27 active weeks' },
+  { label: 'Dated Ships', value: '480 capabilities delivered across 29 active weeks' },
   { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
   { label: 'Active Days', value: '125 working days with attributable verified ships' },
   { label: 'Doctrines', value: '79 architectural inventions and governance patterns' },

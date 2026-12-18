@@ -9,7 +9,7 @@ describe('Shipped page', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Shipped' })).toBeTruthy()
     expect(screen.getByText('Delivery Metrics')).toBeTruthy()
     expect(screen.getByText('Dated Ships')).toBeTruthy()
-    expect(screen.getByText(/354 capabilities delivered across 27 active weeks/)).toBeTruthy()
+    expect(screen.getByText(/480 capabilities delivered across 29 active weeks/)).toBeTruthy()
   })
 
   it('renders filter controls and spheres', () => {
@@ -32,10 +32,10 @@ describe('Shipped page', () => {
 
     const day = screen.getByRole('button', { name: /November 24, 2026/ })
     fireEvent.click(day)
-    expect(screen.getByText(/Showing 2 of 354 capabilities/)).toBeTruthy()
+    expect(screen.getByText(/Showing 2 of 480 capabilities/)).toBeTruthy()
 
     fireEvent.click(day)
-    expect(screen.getByText(/Showing 354 of 354 capabilities/)).toBeTruthy()
+    expect(screen.getByText(/Showing 480 of 480 capabilities/)).toBeTruthy()
   })
 
   it('filters results when searching', () => {
@@ -43,7 +43,7 @@ describe('Shipped page', () => {
     const input = screen.getByPlaceholderText(/Filter by capability/i)
     fireEvent.change(input, { target: { value: 'Domain Intelligence Schema' } })
 
-    expect(screen.getByText(/Showing 4 of 354 capabilities/)).toBeTruthy()
+    expect(screen.getByText(/Showing 4 of 480 capabilities/)).toBeTruthy()
     expect(screen.getByText(/Automated Domain Intelligence Schema CDN deployment/)).toBeTruthy()
   })
 })

@@ -38,16 +38,6 @@ const MONTH_NAMES: Record<string, string> = {
   '2026-06': 'June 2026',
 }
 
-const BASE_METRICS = [
-  { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
-  { label: 'Active Days', value: '125 working days with attributable verified ships' },
-  { label: 'Doctrines', value: '79 architectural inventions and governance patterns' },
-  { label: 'Peak Velocity', value: 'September 2026 (99 verified capability ships)' },
-  { label: 'Longest Streak', value: '22 consecutive calendar days of continuous deployment' },
-]
-
-const NUMBER = new Intl.NumberFormat('en-US')
-
 export function ShippedClient({
   ships,
   contributions,
@@ -89,22 +79,6 @@ export function ShippedClient({
   }, [matched, selectedDate])
 
   const shippedDates = useMemo(() => Array.from(new Set(matched.map((item) => item.date))), [matched])
-  const activeWeeks = useMemo(() => new Set(ships.map((item) => item.week)), [ships])
-
-  const metrics = useMemo(
-    () => [
-      {
-        label: 'Dated Ships',
-        value: `${ships.length} capabilities delivered across ${activeWeeks.size} active weeks`,
-      },
-      {
-        label: 'Contributions (12 mo)',
-        value: `${NUMBER.format(contributions.totals.combined)} across GitHub and Forgejo`,
-      },
-      ...BASE_METRICS,
-    ],
-    [ships.length, activeWeeks.size, contributions.totals.combined],
-  )
 
   // Group filtered items by month
   const groupedByMonth = useMemo(() => {
@@ -120,25 +94,6 @@ export function ShippedClient({
 
   return (
     <div className="space-y-16">
-      {/* Metrics Section */}
-      <section className="border-t border-[var(--edge)] pt-12">
-        <p className="text-[var(--text-muted)] text-sm font-medium tracking-widest uppercase mb-4">
-          Delivery Metrics
-        </p>
-        <div className="space-y-3">
-          {metrics.map((m) => (
-            <div key={m.label} className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-6">
-              <span className="text-[var(--text-primary)] font-medium text-sm font-[family-name:var(--font-mono)] sm:w-[160px] shrink-0">
-                {m.label}
-              </span>
-              <span className="text-[var(--text-muted)] text-sm leading-relaxed">
-                {m.value}
-              </span>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Delivery Heatmap */}
       <section className="border-t border-[var(--edge)] pt-12">
         <ContributionHeatmap
@@ -151,6 +106,17 @@ export function ShippedClient({
 
       {/* Filter & Search Bar */}
       <section className="border-t border-[var(--edge)] pt-12">
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="font-[family-name:var(--font-mono)] text-[10px] uppercase tracking-[0.18em] text-[var(--text-muted)]">
+              Capability index
+            </p>
+            <h2 className="mt-2 text-2xl font-medium tracking-tight text-[var(--text-primary)]">The evidentiary record.</h2>
+          </div>
+          <p className="max-w-md text-sm leading-relaxed text-[var(--text-muted)]">
+            Search {ships.length} attributable ships by capability, repository, or technical sphere.
+          </p>
+        </div>
         <div className="space-y-6">
           <div className="flex flex-col md:flex-row items-stretch md:items-center gap-4 justify-between">
             {/* Search Input */}

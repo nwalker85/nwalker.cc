@@ -11,10 +11,10 @@ export type ContributionData = {
 }
 
 const DAY_MS = 86_400_000
-const CELL = 10
+const CELL = 16
 const GAP = 3
 const STEP = CELL + GAP
-const GUTTER = 30
+const GUTTER = 34
 
 const MONTHS_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 const MONTHS_LONG = [

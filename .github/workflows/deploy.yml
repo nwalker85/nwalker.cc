@@ -69,24 +69,23 @@ jobs:
           echo "exported $(find out -name '*.html' | wc -l) html files"
           du -sh out
 
-      - name: Upload Pages artifact
-        if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: out
-
   # --------------------------------------------------------------------------
-  # Deploy — publishes the verified artifact. Staging is a branch deploy of the
-  # same output; production publishes from the release branch.
+  # Deploy — publishes the `out/` tree to the gh-pages branch, which is the
+  # GitHub Pages publishing source. No cloud provider, no environment gate,
+  # no credential to rotate.
   # --------------------------------------------------------------------------
   deploy:
     needs: verify
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
-      pages: write
-      id-token: write
+      contents: write
     steps:
+      - uses: actions/checkout@v6
+
       - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          force_orphan: true

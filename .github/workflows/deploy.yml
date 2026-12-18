@@ -47,6 +47,11 @@ jobs:
           sed -i '/@nwalker\/token-forge/d' package.json
           pnpm install --no-frozen-lockfile --ignore-scripts
 
+      # Regenerate shipped.json from the canonical wins log so the deployed
+      # site always reflects src/data/wins.md — no hand-editing required.
+      - name: Generate shipped.json from wins.md
+        run: python3 scripts/generate-shipped.py
+
       - name: Lint
         run: pnpm lint
 
@@ -101,6 +106,11 @@ jobs:
         run: |
           sed -i '/@nwalker\/token-forge/d' package.json
           pnpm install --no-frozen-lockfile --ignore-scripts
+
+      # Regenerate shipped.json from the canonical wins log so the deployed
+      # site always reflects src/data/wins.md — no hand-editing required.
+      - name: Generate shipped.json from wins.md
+        run: python3 scripts/generate-shipped.py
 
       - name: Static export
         run: pnpm build

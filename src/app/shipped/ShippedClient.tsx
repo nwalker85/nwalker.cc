@@ -39,7 +39,6 @@ const MONTH_NAMES: Record<string, string> = {
 }
 
 const BASE_METRICS = [
-  { label: 'Dated Ships', value: '480 capabilities delivered across 29 active weeks' },
   { label: 'Engines Managed', value: '198 sovereign engines (55 actively narrated in production)' },
   { label: 'Active Days', value: '125 working days with attributable verified ships' },
   { label: 'Doctrines', value: '79 architectural inventions and governance patterns' },
@@ -90,17 +89,21 @@ export function ShippedClient({
   }, [matched, selectedDate])
 
   const shippedDates = useMemo(() => Array.from(new Set(matched.map((item) => item.date))), [matched])
+  const activeWeeks = useMemo(() => new Set(ships.map((item) => item.week)), [ships])
 
   const metrics = useMemo(
     () => [
-      BASE_METRICS[0],
+      {
+        label: 'Dated Ships',
+        value: `${ships.length} capabilities delivered across ${activeWeeks.size} active weeks`,
+      },
       {
         label: 'Contributions (12 mo)',
         value: `${NUMBER.format(contributions.totals.combined)} across GitHub and Forgejo`,
       },
-      ...BASE_METRICS.slice(1),
+      ...BASE_METRICS,
     ],
-    [contributions.totals.combined],
+    [ships.length, activeWeeks.size, contributions.totals.combined],
   )
 
   // Group filtered items by month

@@ -15,7 +15,7 @@ describe('Shipped page', () => {
     expect(screen.getByText('Contributions')).toBeTruthy()
     expect(screen.getByText('Active ship days')).toBeTruthy()
     expect(screen.getByText('Repositories')).toBeTruthy()
-    expect(screen.getByText('Peak week')).toBeTruthy()
+    expect(screen.getAllByText('Annualized velocity').length).toBeGreaterThan(0)
     expect(screen.getByText('Breadth, not just volume.')).toBeTruthy()
   })
 

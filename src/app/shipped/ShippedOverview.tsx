@@ -1,3 +1,5 @@
+'use client'
+
 import type { ContributionData } from './ContributionHeatmap'
 import type { ShipItem } from './ShippedClient'
 import {
@@ -7,28 +9,60 @@ import {
   sphereVolume,
   weeklyVolume,
   type VolumeBucket,
+  formatNumber,
+  getComparisons,
+  type BaselineComparison,
 } from './metrics'
 
 const NUMBER = new Intl.NumberFormat('en-US')
 
-function Metric({
+function BaselineBadge({ comparison }: { comparison: BaselineComparison }) {
+  return (
+    <span
+      className="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-[family-name:var(--font-mono)] bg-[var(--surface)] border border-[var(--edge)] text-[var(--text-muted)]"
+      title={`${comparison.label}: ${formatNumber(comparison.baselineValue)} ${comparison.baselineUnit} (${comparison.source})`}
+    >
+      {comparison.ratio} {comparison.label}
+    </span>
+  )
+}
+
+function MetricWithBaseline({
   value,
   label,
   detail,
+  comparisons = [],
+  highlight = false,
 }: {
   value: string | number
   label: string
   detail: string
+  comparisons?: BaselineComparison[]
+  highlight?: boolean
 }) {
   return (
-    <div className="border-t border-[var(--edge)] pt-4">
-      <div className="font-[family-name:var(--font-mono)] text-3xl md:text-4xl font-semibold tracking-[-0.06em] text-[var(--text-primary)]">
-        {typeof value === 'number' ? NUMBER.format(value) : value}
+    <div className={`border-t border-[var(--edge)] pt-4 ${highlight ? 'border-l-2 border-[var(--primary)] pl-4' : ''}`}>
+      <div className="flex items-end gap-3 flex-wrap">
+        <div className="font-[family-name:var(--font-mono)] text-3xl md:text-4xl font-semibold tracking-[-0.06em] text-[var(--text-primary)]">
+          {typeof value === 'number' ? NUMBER.format(value) : value}
+        </div>
+        {highlight && (
+          <span className="mb-1 font-[family-name:var(--font-mono)] text-sm uppercase tracking-[0.12em] text-[var(--text-secondary)]">
+            {label}
+          </span>
+        )}
       </div>
       <div className="mt-2 font-[family-name:var(--font-mono)] text-[10px] font-medium uppercase tracking-[0.16em] text-[var(--text-secondary)]">
         {label}
       </div>
       <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">{detail}</p>
+      {comparisons.length > 0 && (
+        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[10px]">
+          {comparisons.map((c, i) => (
+            <BaselineBadge key={i} comparison={c} />
+          ))}
+        </div>
+      )}
     </div>
   )
 }
@@ -68,11 +102,26 @@ export function ShippedOverview({
   const months = monthlyVolume(ships)
   const repositories = distinctRepositories(ships)
   const activeShipDays = new Set(ships.map((item) => item.date)).size
-  const peakWeek = [...weeks].sort((a, b) => b.count - a.count)[0]
   const peakMonth = [...months].sort((a, b) => b.count - a.count)[0]
   const topRepositories = repositoryVolume(ships)
   const spheres = sphereVolume(ships)
   const monthlyPeak = Math.max(...months.map((month) => month.count), 1)
+
+  // Annualized velocity (capabilities per year based on span)
+  const monthKeys = months.map((m) => m.key).sort()
+  const firstMonth = monthKeys[0]
+  const lastMonth = monthKeys[monthKeys.length - 1]
+  const [firstYear, firstMonthNum] = firstMonth.split('-').map(Number)
+  const [lastYear, lastMonthNum] = lastMonth.split('-').map(Number)
+  const monthsSpan = (lastYear - firstYear) * 12 + (lastMonthNum - firstMonthNum) + 1
+  const yearsSpan = monthsSpan / 12
+  const annualizedShips = yearsSpan > 0 ? Math.round(ships.length / yearsSpan) : ships.length
+
+  // Baseline comparisons for key metrics
+  const shipsComparisons = getComparisons(annualizedShips, 'features').slice(0, 3) // Senior IC, 5-person, 10-person
+  const reposComparisons = getComparisons(repositories, 'engines')
+  const daysComparisons = getComparisons(activeShipDays, 'days')
+  const contributionsComparisons = getComparisons(contributions.totals.combined, 'commits').slice(0, 3)
 
   return (
     <div className="space-y-16">
@@ -140,14 +189,31 @@ export function ShippedOverview({
       </section>
 
       <section aria-label="Delivery metrics" className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-4 md:gap-x-10">
-        <Metric
+        <MetricWithBaseline
           value={contributions.totals.combined}
           label="Contributions"
           detail="Rolling 12 months · GitHub + Forgejo"
+          comparisons={contributionsComparisons}
         />
-        <Metric value={activeShipDays} label="Active ship days" detail="Days with at least one verified capability" />
-        <Metric value={repositories} label="Repositories" detail="Distinct systems represented in the record" />
-        <Metric value={peakWeek.count} label="Peak week" detail={peakWeek.label.replace('Week of ', 'Week of ')} />
+        <MetricWithBaseline
+          value={activeShipDays}
+          label="Active ship days"
+          detail="Days with at least one verified capability"
+          comparisons={daysComparisons}
+        />
+        <MetricWithBaseline
+          value={repositories}
+          label="Repositories"
+          detail="Distinct systems represented in the record"
+          comparisons={reposComparisons}
+        />
+        <MetricWithBaseline
+          value={annualizedShips}
+          label="Annualized velocity"
+          detail={`${ships.length} ships over ${yearsSpan.toFixed(1)} years`}
+          comparisons={shipsComparisons}
+          highlight
+        />
       </section>
 
       <section className="border-t border-[var(--edge)] pt-10">
@@ -176,6 +242,20 @@ export function ShippedOverview({
             <VolumeBars buckets={spheres} label="Shipped capabilities by technical sphere" />
           </div>
         </div>
+      </section>
+
+      {/* Baseline sources footnote */}
+      <section className="border-t border-[var(--edge)] pt-8 text-[10px] text-[var(--text-muted)]">
+        <p className="font-[family-name:var(--font-mono)] mb-2">Baseline Sources</p>
+        <ul className="space-y-1 list-disc list-inside">
+          <li>DORA 2024 State of DevOps Report (elite/high/medium/low tiers)</li>
+          <li>SP (Software Productivity) Research — senior IC commit/PR/feature distributions</li>
+          <li>Netflix Tech Blog (2018), Google CACM 2016, Facebook Engineering (2019), Shopify Engineering (2021), Etsy (2017)</li>
+          <li>Industry observation: service counts by company stage (startup → mid-size → enterprise)</li>
+        </ul>
+        <p className="mt-3">
+          Comparisons are directional — your context (solo agent-augmented workflow vs. team) matters more than any benchmark.
+        </p>
       </section>
     </div>
   )

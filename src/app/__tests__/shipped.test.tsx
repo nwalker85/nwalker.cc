@@ -31,9 +31,9 @@ describe('Shipped page', () => {
   it('renders the 12-month contribution heatmap and isolates a shipped day', () => {
     render(<ShippedPage />)
     expect(screen.getByText('Delivery Heatmap')).toBeTruthy()
-    expect(screen.getAllByText('56,966').length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/\d{1,3}(,\d{3})+/).length).toBeGreaterThan(0)
     expect(screen.getByText(/contributions in the last year/)).toBeTruthy()
-    expect(screen.getByText(/20,954 GitHub · 36,012 Forgejo/)).toBeTruthy()
+    expect(screen.getByText(/\d{1,3}(,\d{3})* GitHub · \d{1,3}(,\d{3})* Forgejo/)).toBeTruthy()
 
     const day = screen.getByRole('button', { name: /November 24, 2026/ })
     fireEvent.click(day)

@@ -103,7 +103,7 @@ export function ShippedOverview({
   const months = monthlyVolume(ships)
   const repositories = totalRepositories()
   const reposWithLoggedWins = distinctRepositories(ships)
-  const activeShipDays = new Set(ships.map((item) => item.date)).size
+  const activeShipDays = contributions.activeDays ?? new Set(ships.map((item) => item.date)).size
   const peakMonth = [...months].sort((a, b) => b.count - a.count)[0]
   const topRepositories = repositoryVolume(ships)
   const spheres = sphereVolume(ships)
@@ -200,7 +200,7 @@ export function ShippedOverview({
         <MetricWithBaseline
           value={activeShipDays}
           label="Active ship days"
-          detail="Days with at least one verified capability"
+          detail="Days with ≥1 commit across all repos (last 365 days)"
           comparisons={daysComparisons}
         />
         <MetricWithBaseline

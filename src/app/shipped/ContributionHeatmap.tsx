@@ -7,6 +7,8 @@ export type ContributionData = {
   window: { from: string; to: string }
   sources: { github: string; forgejo: string }
   totals: { github: number; forgejo: number; combined: number }
+  activeDays: number
+  calendarDays: number
   days: Record<string, [number, number]>
 }
 

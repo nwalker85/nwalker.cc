@@ -4,6 +4,7 @@ import contributionsData from '@/data/contributions.json'
 import { ShippedClient, type ShipItem } from './ShippedClient'
 import { ShippedOverview } from './ShippedOverview'
 import type { ContributionData } from './ContributionHeatmap'
+import { totalRepositories } from './metrics'
 
 const ships = shippedData as ShipItem[]
 const monthNames: Record<string, string> = {
@@ -24,7 +25,7 @@ export function generateMetadata(): Metadata {
   return {
     title: 'Shipped | Nathan Walker',
     description:
-      `Evidentiary record of ${ships.length} shipped capabilities across 198 sovereign engines between ${monthsPresent}.`,
+      `Evidentiary record of ${ships.length} shipped capabilities across ${totalRepositories()} sovereign engines between ${monthsPresent}.`,
     alternates: {
       canonical: '/shipped',
     },
@@ -32,7 +33,7 @@ export function generateMetadata(): Metadata {
       type: 'website',
       url: '/shipped',
       title: 'Shipped — Evidentiary Record',
-      description: `${ships.length} attributable engineering capabilities delivered across 198 sovereign engines.`,
+      description: `${ships.length} attributable engineering capabilities delivered across ${totalRepositories()} sovereign engines.`,
     },
   }
 }

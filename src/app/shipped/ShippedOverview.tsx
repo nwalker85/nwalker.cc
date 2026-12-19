@@ -8,6 +8,7 @@ import {
   repositoryVolume,
   sphereVolume,
   weeklyVolume,
+  totalRepositories,
   type VolumeBucket,
   formatNumber,
   getComparisons,
@@ -100,7 +101,8 @@ export function ShippedOverview({
 }) {
   const weeks = weeklyVolume(ships)
   const months = monthlyVolume(ships)
-  const repositories = distinctRepositories(ships)
+  const repositories = totalRepositories()
+  const reposWithLoggedWins = distinctRepositories(ships)
   const activeShipDays = new Set(ships.map((item) => item.date)).size
   const peakMonth = [...months].sort((a, b) => b.count - a.count)[0]
   const topRepositories = repositoryVolume(ships)
@@ -204,7 +206,7 @@ export function ShippedOverview({
         <MetricWithBaseline
           value={repositories}
           label="Repositories"
-          detail="Distinct systems represented in the record"
+          detail={`${reposWithLoggedWins} with logged wins · ${repositories} tracked across Forgejo + GitHub`}
           comparisons={reposComparisons}
         />
         <MetricWithBaseline

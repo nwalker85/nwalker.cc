@@ -1,4 +1,5 @@
 import type { ShipItem } from './ShippedClient'
+import repoInventoryJson from '@/data/repos.json'
 
 export type VolumeBucket = {
   key: string
@@ -313,4 +314,30 @@ export function sphereVolume(items: ShipItem[]): VolumeBucket[] {
 
 export function distinctRepositories(items: ShipItem[]): number {
   return new Set(items.flatMap((item) => item.repos).filter(Boolean)).size
+}
+
+/**
+ * Total repos tracked across Forgejo + GitHub (mirrors deduplicated).
+ * Sourced from scripts/reconcile-repos.py -> src/data/repos.json.
+ */
+export type RepoInventory = {
+  total: number
+  forgejo_total: number
+  github_total: number
+  mirrors: number
+  forgejo_only: number
+  github_only: number
+  mirror_names: string[]
+  repos: string[]
+  source: { forgejo: string; github: string }
+}
+
+const repoInventory = repoInventoryJson as unknown as RepoInventory
+
+export function totalRepositories(): number {
+  return repoInventory.total
+}
+
+export function reposWithWins(items: ShipItem[]): string[] {
+  return [...new Set(items.flatMap((item) => item.repos).filter(Boolean))].sort()
 }

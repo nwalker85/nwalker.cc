@@ -1,0 +1,724 @@
+{
+  "layers": [
+    {
+      "layer": 1,
+      "name": "Physical / Infrastructure",
+      "repos": [
+        {
+          "name": "k0s",
+          "label": "k0s",
+          "group": "compute",
+          "score": 13,
+          "size": 17.9,
+          "hasRepo": false
+        },
+        {
+          "name": "pikvm",
+          "label": "PiKVM",
+          "group": "hardware",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "tl-sg108e",
+          "label": "TL-SG108E",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "andi vari",
+          "label": "andvari (DS225+)",
+          "group": "storage",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "crs310-sw",
+          "label": "crs310-sw",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "eikthyrnir",
+          "label": "eikthyrnir",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "fenrir",
+          "label": "fenrir",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "flint3",
+          "label": "flint3 (GL-Flint3)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "gps-time",
+          "label": "gps-time (Orange Pi)",
+          "group": "hardware",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "grani",
+          "label": "grani",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "hap-ap2",
+          "label": "hAP ac2",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "hrafngud",
+          "label": "hrafngud",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "modi",
+          "label": "modi (OPNsense)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "odin",
+          "label": "odin",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "opal",
+          "label": "opal (GL-SFT1200)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "owl-noir",
+          "label": "owl-noir (Pi Zero)",
+          "group": "sensors",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "owl-noir-duo",
+          "label": "owl-noir-duo",
+          "group": "sensors",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "rabbit",
+          "label": "rabbit (GL-AXT1800)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "shade",
+          "label": "shade (Orange Pi)",
+          "group": "hardware",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "shadow",
+          "label": "shadow (AR300M)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "skoll",
+          "label": "skoll",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "sleipner",
+          "label": "sleipner",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "css326-sw",
+          "label": "sw-core (CSS326)",
+          "group": "network",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "tyr",
+          "label": "tyr",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "vakr",
+          "label": "vakr",
+          "group": "hosts",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "name": "Network / Overlay",
+      "repos": [
+        {
+          "name": "Bifr\u00f6st",
+          "label": "Bifr\u00f6st",
+          "group": "overlay",
+          "score": 20,
+          "size": 27.1,
+          "hasRepo": false
+        },
+        {
+          "name": "Yggdrasil",
+          "label": "Yggdrasil",
+          "group": "overlay",
+          "score": 13,
+          "size": 17.9,
+          "hasRepo": false
+        },
+        {
+          "name": "gullveig",
+          "label": "Gullveig",
+          "group": "observability",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "Tailscale",
+          "label": "Tailscale",
+          "group": "overlay",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Traefik",
+          "label": "Traefik",
+          "group": "ingress",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Unbound",
+          "label": "Unbound",
+          "group": "dns",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "headscale",
+          "label": "headscale",
+          "group": "overlay",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "name": "Identity / Access",
+      "repos": [
+        {
+          "name": "SPIRE",
+          "label": "SPIRE",
+          "group": "identity",
+          "score": 18,
+          "size": 24.4,
+          "hasRepo": false
+        },
+        {
+          "name": "Keycloak",
+          "label": "Keycloak",
+          "group": "identity",
+          "score": 14,
+          "size": 19.2,
+          "hasRepo": false
+        },
+        {
+          "name": "Erwin",
+          "label": "Erwin",
+          "group": "identity",
+          "score": 10,
+          "size": 14.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Kanidm",
+          "label": "Kanidm",
+          "group": "identity",
+          "score": 9,
+          "size": 12.7,
+          "hasRepo": false
+        },
+        {
+          "name": "Cedar",
+          "label": "Cedar",
+          "group": "authorization",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "OpenFGA",
+          "label": "OpenFGA",
+          "group": "authorization",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Zitadel",
+          "label": "Zitadel",
+          "group": "identity",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "name": "Platform / Compute",
+      "repos": [
+        {
+          "name": "Argo CD",
+          "label": "Argo CD",
+          "group": "gitops",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Docker",
+          "label": "Docker",
+          "group": "container",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Forgejo",
+          "label": "Forgejo",
+          "group": "git",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Harbor",
+          "label": "Harbor",
+          "group": "registry",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Norns",
+          "label": "Norns (K3s)",
+          "group": "kubernetes",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Runner",
+          "label": "forgejo-runner",
+          "group": "ci",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "k3s",
+          "label": "k3s",
+          "group": "kubernetes",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "name": "Observability / Operations",
+      "repos": [
+        {
+          "name": "Heimdall",
+          "label": "Heimdall",
+          "group": "observability",
+          "score": 14,
+          "size": 19.2,
+          "hasRepo": false
+        },
+        {
+          "name": "ClickHouse",
+          "label": "ClickHouse",
+          "group": "analytics",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Grafana",
+          "label": "Grafana",
+          "group": "dashboards",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Loki",
+          "label": "Loki",
+          "group": "logs",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Mimir",
+          "label": "Mimir",
+          "group": "observability",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Snotra",
+          "label": "Snotra",
+          "group": "review",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Vector",
+          "label": "Vector",
+          "group": "telemetry",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "name": "Runtime / Execution",
+      "repos": [
+        {
+          "name": "Got",
+          "label": "GOT",
+          "group": "tracing",
+          "score": 16,
+          "size": 21.8,
+          "hasRepo": false
+        },
+        {
+          "name": "Sindri",
+          "label": "Sindri",
+          "group": "execution",
+          "score": 8,
+          "size": 11.4,
+          "hasRepo": false
+        },
+        {
+          "name": "FS Policy",
+          "label": "FS Policy",
+          "group": "sandbox",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Wasm",
+          "label": "Wasm",
+          "group": "sandbox",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "name": "Application / Product",
+      "repos": [
+        {
+          "name": "Photon",
+          "label": "Photon",
+          "group": "editor",
+          "score": 76,
+          "size": 100.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Runestack",
+          "label": "Runestack",
+          "group": "runtime",
+          "score": 60,
+          "size": 79.2,
+          "hasRepo": false
+        },
+        {
+          "name": "Yager",
+          "label": "Yager",
+          "group": "runtime",
+          "score": 34,
+          "size": 45.3,
+          "hasRepo": false
+        },
+        {
+          "name": "Ratatoskr",
+          "label": "Ratatoskr",
+          "group": "messaging",
+          "score": 28,
+          "size": 37.5,
+          "hasRepo": false
+        },
+        {
+          "name": "Ullr",
+          "label": "Ullr",
+          "group": "cli",
+          "score": 24,
+          "size": 32.3,
+          "hasRepo": false
+        },
+        {
+          "name": "Photon Next",
+          "label": "Photon Next",
+          "group": "editor",
+          "score": 17,
+          "size": 23.1,
+          "hasRepo": false
+        },
+        {
+          "name": "M\u00edmir",
+          "label": "M\u00edmir",
+          "group": "knowledge",
+          "score": 8,
+          "size": 11.4,
+          "hasRepo": false
+        },
+        {
+          "name": "Puter",
+          "label": "Puter",
+          "group": "desktop",
+          "score": 8,
+          "size": 11.4,
+          "hasRepo": false
+        },
+        {
+          "name": "Huginn",
+          "label": "Huginn",
+          "group": "messaging",
+          "score": 5,
+          "size": 7.5,
+          "hasRepo": false
+        },
+        {
+          "name": "Vidar",
+          "label": "Vidar",
+          "group": "api",
+          "score": 2,
+          "size": 3.6,
+          "hasRepo": false
+        },
+        {
+          "name": "Tyr",
+          "label": "Tyr",
+          "group": "audit",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "name": "Knowledge / Domain",
+      "repos": [
+        {
+          "name": "EAT",
+          "label": "EAT (Entity-Attribute-Tag)",
+          "group": "schema",
+          "score": 22,
+          "size": 29.7,
+          "hasRepo": false
+        },
+        {
+          "name": "DIS",
+          "label": "DIS (Domain Intelligence)",
+          "group": "schema",
+          "score": 13,
+          "size": 17.9,
+          "hasRepo": false
+        },
+        {
+          "name": "Idunn",
+          "label": "Idunn (legacy)",
+          "group": "knowledge",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "MDE",
+          "label": "MDE (legacy)",
+          "group": "knowledge",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "rdom-method",
+          "label": "RDOM (Book II)",
+          "group": "method",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "rlom-method",
+          "label": "RLOM (Book I)",
+          "group": "method",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "rrom-method",
+          "label": "RROM (Book III)",
+          "group": "method",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": true
+        },
+        {
+          "name": "Canon",
+          "label": "Sovereign Canon",
+          "group": "knowledge",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "name": "Governance / Policy",
+      "repos": [
+        {
+          "name": "ADR",
+          "label": "ADRs",
+          "group": "governance",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Axiom Seven",
+          "label": "Axiom Seven",
+          "group": "governance",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Evidence Rail",
+          "label": "Evidence Rail",
+          "group": "governance",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Forseti",
+          "label": "Forseti",
+          "group": "admission",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "OpenFGA+Cedar",
+          "label": "OpenFGA + Cedar",
+          "group": "authorization",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Valkyrie",
+          "label": "Valkyrie",
+          "group": "admission",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        },
+        {
+          "name": "Varar",
+          "label": "Varar Gate",
+          "group": "admission",
+          "score": 0,
+          "size": 1.0,
+          "hasRepo": false
+        }
+      ]
+    }
+  ],
+  "totalRepos": 238,
+  "maxScore": 76
+}

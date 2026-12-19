@@ -1,8 +1,11 @@
+import type { HeatmapData } from './DomainHeatmap'
 import type { Metadata } from 'next'
 import shippedData from '@/data/shipped.json'
 import contributionsData from '@/data/contributions.json'
+import heatmapData from '@/data/domain-heatmap.json'
 import { ShippedClient, type ShipItem } from './ShippedClient'
 import { ShippedOverview } from './ShippedOverview'
+import { DomainHeatmap } from './DomainHeatmap'
 import type { ContributionData } from './ContributionHeatmap'
 import { totalRepositories } from './metrics'
 
@@ -45,6 +48,7 @@ export default function ShippedPage() {
     <main className="px-5 sm:px-8">
       <div className="mx-auto max-w-[1180px] space-y-16 py-16 md:py-20">
         <ShippedOverview ships={ships} contributions={contributions} />
+        <DomainHeatmap data={heatmapData as HeatmapData} />
         <ShippedClient ships={ships} contributions={contributions} />
       </div>
     </main>

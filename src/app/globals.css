@@ -35,3 +35,40 @@ body {
     animation: none;
   }
 }
+
+/* Contribution heatmap: GitHub-shaped grid on the estate palette.
+   Levels blend toward --primary so the ramp stays in the brand hue;
+   the rgba line is the fallback for engines without color-mix. */
+.heatmap-cell {
+  background-color: var(--surface-variant);
+  border: 1px solid transparent;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.heatmap-cell:hover {
+  border-color: var(--text-secondary);
+}
+
+.heatmap-cell[data-level='1'] {
+  background-color: rgba(30, 103, 255, 0.22);
+  background-color: color-mix(in srgb, var(--primary) 22%, var(--surface-variant));
+}
+
+.heatmap-cell[data-level='2'] {
+  background-color: rgba(30, 103, 255, 0.45);
+  background-color: color-mix(in srgb, var(--primary) 45%, var(--surface-variant));
+}
+
+.heatmap-cell[data-level='3'] {
+  background-color: var(--primary);
+}
+
+.heatmap-cell[data-level='4'] {
+  background-color: var(--primary-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heatmap-cell {
+    transition: none;
+  }
+}

@@ -1,0 +1,1005 @@
+{
+  "generatedAt": "2026-12-21T21:53:49.854Z",
+  "window": {
+    "from": "2025-12-22",
+    "to": "2026-12-21"
+  },
+  "sources": {
+    "github": "nwalker85",
+    "forgejo": "nate"
+  },
+  "totalCommits": 6099,
+  "activeRepos": 242,
+  "totalReposTracked": 246,
+  "dedupe": {
+    "method": "commit-sha",
+    "githubCommitsScanned": 1413,
+    "failedRepos": 0
+  },
+  "repos": [
+    {
+      "full": "nwalker85/heimdall",
+      "count": 1037
+    },
+    {
+      "full": "nate/claudeconfig",
+      "count": 150
+    },
+    {
+      "full": "nate/freyr",
+      "count": 150
+    },
+    {
+      "full": "nate/mimir-ts",
+      "count": 150
+    },
+    {
+      "full": "nate/yager",
+      "count": 150
+    },
+    {
+      "full": "nate/homebrew-tools",
+      "count": 149
+    },
+    {
+      "full": "nate/photon",
+      "count": 149
+    },
+    {
+      "full": "nate/audio-app",
+      "count": 148
+    },
+    {
+      "full": "nate/ioslogs",
+      "count": 148
+    },
+    {
+      "full": "nate/loki",
+      "count": 148
+    },
+    {
+      "full": "nate/gjallarhorn",
+      "count": 139
+    },
+    {
+      "full": "nate/doomstadt",
+      "count": 133
+    },
+    {
+      "full": "mimir/mimir-ts",
+      "count": 116
+    },
+    {
+      "full": "nate/control-plane",
+      "count": 116
+    },
+    {
+      "full": "nwalker85/nwalker.cc",
+      "count": 115
+    },
+    {
+      "full": "nate/forgejo-runner-scheduler",
+      "count": 100
+    },
+    {
+      "full": "nate/argus-ui",
+      "count": 85
+    },
+    {
+      "full": "nate/vidar",
+      "count": 85
+    },
+    {
+      "full": "nate/norns-gitops",
+      "count": 79
+    },
+    {
+      "full": "nate/puter",
+      "count": 79
+    },
+    {
+      "full": "nate/agent-config",
+      "count": 74
+    },
+    {
+      "full": "nate/traefik-config",
+      "count": 73
+    },
+    {
+      "full": "nate/runestack-governance",
+      "count": 72
+    },
+    {
+      "full": "nate/amp-live-aid",
+      "count": 67
+    },
+    {
+      "full": "nate/resource-monitor",
+      "count": 65
+    },
+    {
+      "full": "nate/bifrost",
+      "count": 57
+    },
+    {
+      "full": "nate/huginn",
+      "count": 54
+    },
+    {
+      "full": "nate/wiretap",
+      "count": 54
+    },
+    {
+      "full": "nate/Aesir",
+      "count": 53
+    },
+    {
+      "full": "nate/engineering-standards-docs-legacy",
+      "count": 51
+    },
+    {
+      "full": "nate/ios-event-catalog",
+      "count": 50
+    },
+    {
+      "full": "nate/labmon",
+      "count": 50
+    },
+    {
+      "full": "nwalker85/ultradex",
+      "count": 49
+    },
+    {
+      "full": "nate/plumcreek",
+      "count": 48
+    },
+    {
+      "full": "nate/observe",
+      "count": 42
+    },
+    {
+      "full": "nate/forge-toolkit",
+      "count": 41
+    },
+    {
+      "full": "nate/huginn-platform",
+      "count": 40
+    },
+    {
+      "full": "nate/ravenhelm-contracts",
+      "count": 38
+    },
+    {
+      "full": "nate/vitki",
+      "count": 38
+    },
+    {
+      "full": "nate/architecture",
+      "count": 37
+    },
+    {
+      "full": "nate/project-factory",
+      "count": 36
+    },
+    {
+      "full": "nate/thor",
+      "count": 33
+    },
+    {
+      "full": "nate/runestack",
+      "count": 31
+    },
+    {
+      "full": "nate/snotra",
+      "count": 31
+    },
+    {
+      "full": "nate/forseti",
+      "count": 30
+    },
+    {
+      "full": "nate/bonquida",
+      "count": 29
+    },
+    {
+      "full": "nate/mothr",
+      "count": 29
+    },
+    {
+      "full": "nate/import-backup",
+      "count": 28
+    },
+    {
+      "full": "nate/diagrams",
+      "count": 25
+    },
+    {
+      "full": "nate/muninn",
+      "count": 25
+    },
+    {
+      "full": "nate/ravenhelm-co",
+      "count": 25
+    },
+    {
+      "full": "nate/rick-flag",
+      "count": 25
+    },
+    {
+      "full": "nate/escalation-notifier",
+      "count": 24
+    },
+    {
+      "full": "nate/matrix",
+      "count": 24
+    },
+    {
+      "full": "nate/mimir-grammar",
+      "count": 24
+    },
+    {
+      "full": "nate/ravenhelm-ai",
+      "count": 24
+    },
+    {
+      "full": "nate/repo-baselines",
+      "count": 24
+    },
+    {
+      "full": "nwalker85/token-forge-server",
+      "count": 24
+    },
+    {
+      "full": "nwalker85/domainintelligenceschema",
+      "count": 23
+    },
+    {
+      "full": "nate/rh",
+      "count": 22
+    },
+    {
+      "full": "nate/fenrir-config",
+      "count": 21
+    },
+    {
+      "full": "nate/vedrfolnir",
+      "count": 21
+    },
+    {
+      "full": "nate/agentropy-experiments",
+      "count": 20
+    },
+    {
+      "full": "nate/ratatoskr",
+      "count": 20
+    },
+    {
+      "full": "nate/hrafngrima-vault",
+      "count": 19
+    },
+    {
+      "full": "nate/network-configs",
+      "count": 19
+    },
+    {
+      "full": "nate/the-work",
+      "count": 19
+    },
+    {
+      "full": "nwalker85/rlom-method",
+      "count": 19
+    },
+    {
+      "full": "engagements/parloa-amp-case-study",
+      "count": 18
+    },
+    {
+      "full": "nate/argus",
+      "count": 18
+    },
+    {
+      "full": "nate/galdr-ios",
+      "count": 18
+    },
+    {
+      "full": "nate/gullveig",
+      "count": 18
+    },
+    {
+      "full": "nate/message-watch",
+      "count": 18
+    },
+    {
+      "full": "nate/yggdrasil",
+      "count": 18
+    },
+    {
+      "full": "epas-platform/spec",
+      "count": 17
+    },
+    {
+      "full": "nate/valkyrie",
+      "count": 17
+    },
+    {
+      "full": "nate/bifrost-docs2",
+      "count": 16
+    },
+    {
+      "full": "nate/bug",
+      "count": 16
+    },
+    {
+      "full": "nate/heimdall-mcp",
+      "count": 16
+    },
+    {
+      "full": "nate/ravenhelm-sdk-ts",
+      "count": 16
+    },
+    {
+      "full": "nate/rig",
+      "count": 16
+    },
+    {
+      "full": "nate/donatello",
+      "count": 15
+    },
+    {
+      "full": "nate/mfaa-spec",
+      "count": 15
+    },
+    {
+      "full": "nwalker85/unmute-mlx-bridge",
+      "count": 15
+    },
+    {
+      "full": "nate/codex-orchestrate",
+      "count": 14
+    },
+    {
+      "full": "nate/draupnir",
+      "count": 14
+    },
+    {
+      "full": "nate/ravenmaskos-ccc-web",
+      "count": 14
+    },
+    {
+      "full": "nwalker85/wins",
+      "count": 14
+    },
+    {
+      "full": "nate/dis-dossiers",
+      "count": 13
+    },
+    {
+      "full": "nate/doomstadt-macos",
+      "count": 13
+    },
+    {
+      "full": "nwalker85/odinos",
+      "count": 13
+    },
+    {
+      "full": "nate/fenrir-reason",
+      "count": 11
+    },
+    {
+      "full": "nate/mimir-rebuild",
+      "count": 11
+    },
+    {
+      "full": "nate/mimir-sdk",
+      "count": 11
+    },
+    {
+      "full": "nate/ravenhelm-llm-core",
+      "count": 11
+    },
+    {
+      "full": "nate/ravenhelm-ui-react",
+      "count": 11
+    },
+    {
+      "full": "epas-platform/starter",
+      "count": 10
+    },
+    {
+      "full": "nate/agent-api",
+      "count": 10
+    },
+    {
+      "full": "nate/althing",
+      "count": 10
+    },
+    {
+      "full": "nate/runestack-mis",
+      "count": 10
+    },
+    {
+      "full": "nate/sdrangel-mcp",
+      "count": 10
+    },
+    {
+      "full": "nate/yggdrasil-tyr",
+      "count": 10
+    },
+    {
+      "full": "thework/theworkd",
+      "count": 10
+    },
+    {
+      "full": "nate/ravenhelm-observability-py",
+      "count": 9
+    },
+    {
+      "full": "nate/reclaim-space",
+      "count": 9
+    },
+    {
+      "full": "nate/hrafngud-pki",
+      "count": 8
+    },
+    {
+      "full": "nwalker85/agentropy",
+      "count": 8
+    },
+    {
+      "full": "argus/barnowl",
+      "count": 7
+    },
+    {
+      "full": "nate/ble-aggregator",
+      "count": 7
+    },
+    {
+      "full": "nate/linear-guidebook",
+      "count": 7
+    },
+    {
+      "full": "nate/mystique",
+      "count": 7
+    },
+    {
+      "full": "nate/ravenhelm-observability-ts",
+      "count": 7
+    },
+    {
+      "full": "nate/ravenmaskos-ccc",
+      "count": 7
+    },
+    {
+      "full": "nate/web-estate-drafts",
+      "count": 7
+    },
+    {
+      "full": "nwalker85/rdom-method",
+      "count": 7
+    },
+    {
+      "full": "nwalker85/works",
+      "count": 7
+    },
+    {
+      "full": "nate/agentmon-rs",
+      "count": 6
+    },
+    {
+      "full": "nate/drift-sentinel",
+      "count": 6
+    },
+    {
+      "full": "nate/eat",
+      "count": 6
+    },
+    {
+      "full": "nate/erwin",
+      "count": 6
+    },
+    {
+      "full": "nate/erwin-studio",
+      "count": 6
+    },
+    {
+      "full": "nate/heimdall-trigger",
+      "count": 6
+    },
+    {
+      "full": "nate/idunn",
+      "count": 6
+    },
+    {
+      "full": "nate/leaf",
+      "count": 6
+    },
+    {
+      "full": "nate/qwen3-tts",
+      "count": 6
+    },
+    {
+      "full": "nate/rootfifth-web",
+      "count": 6
+    },
+    {
+      "full": "nwalker85/rrom-method",
+      "count": 6
+    },
+    {
+      "full": "thework/thework-desktop",
+      "count": 6
+    },
+    {
+      "full": "nate/android-lab",
+      "count": 5
+    },
+    {
+      "full": "nate/bridge-sandbox",
+      "count": 5
+    },
+    {
+      "full": "nate/edm",
+      "count": 5
+    },
+    {
+      "full": "nate/engineering-standards",
+      "count": 5
+    },
+    {
+      "full": "nate/odinsrunes",
+      "count": 5
+    },
+    {
+      "full": "nate/rack-elevation",
+      "count": 5
+    },
+    {
+      "full": "nate/ravenhelm-observability-rs",
+      "count": 5
+    },
+    {
+      "full": "nate/ravenhelm-ui",
+      "count": 5
+    },
+    {
+      "full": "nate/release-sandbox",
+      "count": 5
+    },
+    {
+      "full": "nate/yggdrasil-rules",
+      "count": 5
+    },
+    {
+      "full": "nwalker85/noise-watch",
+      "count": 5
+    },
+    {
+      "full": "nwalker85/nwalker-cc-published",
+      "count": 5
+    },
+    {
+      "full": "nate/erwin-clip",
+      "count": 4
+    },
+    {
+      "full": "nate/fenrir",
+      "count": 4
+    },
+    {
+      "full": "nate/gna",
+      "count": 4
+    },
+    {
+      "full": "nate/mystique-web",
+      "count": 4
+    },
+    {
+      "full": "nate/odin-llm-config",
+      "count": 4
+    },
+    {
+      "full": "nate/ravenhelm-llm-sdk-py",
+      "count": 4
+    },
+    {
+      "full": "nwalker85/kvasir",
+      "count": 4
+    },
+    {
+      "full": "nwalker85/ravenhelm-ai-published",
+      "count": 4
+    },
+    {
+      "full": "nwalker85/token-forge",
+      "count": 4
+    },
+    {
+      "full": "thework/thework-ui",
+      "count": 4
+    },
+    {
+      "full": "nate/conspiracy-of-ravens-vault",
+      "count": 3
+    },
+    {
+      "full": "nate/custody",
+      "count": 3
+    },
+    {
+      "full": "nate/domain-designer",
+      "count": 3
+    },
+    {
+      "full": "nate/field-notes-substack",
+      "count": 3
+    },
+    {
+      "full": "nate/frith",
+      "count": 3
+    },
+    {
+      "full": "nate/hermodr",
+      "count": 3
+    },
+    {
+      "full": "nate/neustar-lookup",
+      "count": 3
+    },
+    {
+      "full": "nate/parloa-demo-composer",
+      "count": 3
+    },
+    {
+      "full": "nate/ratatoskr-svelte",
+      "count": 3
+    },
+    {
+      "full": "nate/ratatoskr-watchdog",
+      "count": 3
+    },
+    {
+      "full": "nate/ravenhelm-evals",
+      "count": 3
+    },
+    {
+      "full": "nate/ravenhelm-observability-go",
+      "count": 3
+    },
+    {
+      "full": "nate/ravenhelm-observability-swift",
+      "count": 3
+    },
+    {
+      "full": "nate/ravenhelm-oidc-client",
+      "count": 3
+    },
+    {
+      "full": "nate/runestack-ai",
+      "count": 3
+    },
+    {
+      "full": "nate/slack-mcp",
+      "count": 3
+    },
+    {
+      "full": "nate/unmute",
+      "count": 3
+    },
+    {
+      "full": "nate/unmute-mlx-bridge",
+      "count": 3
+    },
+    {
+      "full": "nwalker85/cc-monitor",
+      "count": 3
+    },
+    {
+      "full": "nwalker85/resume",
+      "count": 3
+    },
+    {
+      "full": "nate/agent-accountability-service",
+      "count": 2
+    },
+    {
+      "full": "nate/agent-accountability-verifier",
+      "count": 2
+    },
+    {
+      "full": "nate/agent-governance-daml",
+      "count": 2
+    },
+    {
+      "full": "nate/agent-ledger-anchor-contracts",
+      "count": 2
+    },
+    {
+      "full": "nate/agentropy-paper",
+      "count": 2
+    },
+    {
+      "full": "nate/dis-parloa-demo-generator",
+      "count": 2
+    },
+    {
+      "full": "nate/domain-dossiers",
+      "count": 2
+    },
+    {
+      "full": "nate/doomstadt-desktop",
+      "count": 2
+    },
+    {
+      "full": "nate/erwin-companion",
+      "count": 2
+    },
+    {
+      "full": "nate/erwin-tui",
+      "count": 2
+    },
+    {
+      "full": "nate/forgeglass-fg20-signing-smoke-20260707T213415Z",
+      "count": 2
+    },
+    {
+      "full": "nate/hrafngrima-com",
+      "count": 2
+    },
+    {
+      "full": "nate/hrafngrima-manifesto-vault",
+      "count": 2
+    },
+    {
+      "full": "nate/iosmon",
+      "count": 2
+    },
+    {
+      "full": "nate/iostools",
+      "count": 2
+    },
+    {
+      "full": "nate/llm-jwt-auth",
+      "count": 2
+    },
+    {
+      "full": "nate/mfaa-ios",
+      "count": 2
+    },
+    {
+      "full": "nate/op-fleet",
+      "count": 2
+    },
+    {
+      "full": "nate/parloa-summitcare-member-service-demo",
+      "count": 2
+    },
+    {
+      "full": "nate/rannsaka",
+      "count": 2
+    },
+    {
+      "full": "nate/ravenhelm-flutter-host",
+      "count": 2
+    },
+    {
+      "full": "nate/ravenhelm-observability-svelte",
+      "count": 2
+    },
+    {
+      "full": "nate/ravenhelm-vault",
+      "count": 2
+    },
+    {
+      "full": "nate/repo-bootstrap",
+      "count": 2
+    },
+    {
+      "full": "nate/runestack-ui",
+      "count": 2
+    },
+    {
+      "full": "nate/sindri",
+      "count": 2
+    },
+    {
+      "full": "nate/sovereign-voice-agent-template",
+      "count": 2
+    },
+    {
+      "full": "nate/the-work-web-staging",
+      "count": 2
+    },
+    {
+      "full": "nate/theviking-camper-dash",
+      "count": 2
+    },
+    {
+      "full": "nate/tyr",
+      "count": 2
+    },
+    {
+      "full": "nate/valknut-doctrine-vault",
+      "count": 2
+    },
+    {
+      "full": "nate/vokr",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/agentfoundry",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/dex-mcp",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/isip",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/ravenhelm-ai-site",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/ravenhelm-co-site",
+      "count": 2
+    },
+    {
+      "full": "nwalker85/runestack-ai-site",
+      "count": 2
+    },
+    {
+      "full": "epas-platform/.github",
+      "count": 1
+    },
+    {
+      "full": "nate/adk-agent",
+      "count": 1
+    },
+    {
+      "full": "nate/agentropy-protocol",
+      "count": 1
+    },
+    {
+      "full": "nate/armory-vault",
+      "count": 1
+    },
+    {
+      "full": "nate/checkout-custody",
+      "count": 1
+    },
+    {
+      "full": "nate/clothes-make-the-man-vault",
+      "count": 1
+    },
+    {
+      "full": "nate/dis-shacl-cue-poc",
+      "count": 1
+    },
+    {
+      "full": "nate/frigg",
+      "count": 1
+    },
+    {
+      "full": "nate/got",
+      "count": 1
+    },
+    {
+      "full": "nate/hrafngrima",
+      "count": 1
+    },
+    {
+      "full": "nate/hrafngud-forgejo",
+      "count": 1
+    },
+    {
+      "full": "nate/mcp-outline",
+      "count": 1
+    },
+    {
+      "full": "nate/midgard-vault",
+      "count": 1
+    },
+    {
+      "full": "nate/MyMCP",
+      "count": 1
+    },
+    {
+      "full": "nate/noise-watch",
+      "count": 1
+    },
+    {
+      "full": "nate/opencode-fenrir",
+      "count": 1
+    },
+    {
+      "full": "nate/otel-collector",
+      "count": 1
+    },
+    {
+      "full": "nate/parloa-dad-joke-agent",
+      "count": 1
+    },
+    {
+      "full": "nate/phone-lookup",
+      "count": 1
+    },
+    {
+      "full": "nate/ravenhelm-agent-studio",
+      "count": 1
+    },
+    {
+      "full": "nate/ravenhelm-ui-svelte",
+      "count": 1
+    },
+    {
+      "full": "nate/rootfifth",
+      "count": 1
+    },
+    {
+      "full": "nate/transcribe-cli",
+      "count": 1
+    },
+    {
+      "full": "nate/vokr-codex-vault",
+      "count": 1
+    },
+    {
+      "full": "nate/vordr",
+      "count": 1
+    },
+    {
+      "full": "nate/vordr-smoketest",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/bsmcli",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/dt",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/FreeTakServer-UI",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/homebrew-tools",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/human-message-schema",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/machine-doctor",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/mcp-outline",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/nwalker85",
+      "count": 1
+    },
+    {
+      "full": "nwalker85/audit-chain",
+      "count": 0
+    },
+    {
+      "full": "nwalker85/FreeTakServer",
+      "count": 0
+    },
+    {
+      "full": "nwalker85/photon-releases",
+      "count": 0
+    },
+    {
+      "full": "nwalker85/voicebox",
+      "count": 0
+    }
+  ]
+}

@@ -1,173 +1,123 @@
-name: Deploy Portfolio
+name: Deploy
 
+# This site is a static export served from GitHub Pages. The deploy artifact is
+# the compiled output of a commit — there is no origin, no container, no cloud
+# provider, and no credential to rotate.
 on:
   push:
-    branches: [develop]
+    branches: [develop, main]
     tags: ['v*.*.*']
   pull_request:
     branches: [develop, main]
+  workflow_dispatch:
 
 permissions:
-  id-token: write
   contents: read
 
-env:
-  AWS_REGION: us-east-1
-  ECR_REPOSITORY: portfolio-website
-  ECS_CLUSTER: portfolio-cluster
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   # --------------------------------------------------------------------------
-  # Validate on PRs and pushes
+  # Verify — runs on every PR and every push. A build that cannot export never
+  # reaches a branch, because export failures are architectural, not cosmetic.
   # --------------------------------------------------------------------------
-  validate:
+  verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - name: Lint Dockerfile
-        uses: hadolint/hadolint-action@v3.1.0
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
         with:
-          dockerfile: Dockerfile
-          failure-threshold: warning
+          version: 9.15.9
 
-      - name: Terraform fmt
-        uses: hashicorp/setup-terraform@v3
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          terraform_version: 1.6
-      - run: terraform fmt -check -recursive infra/
+          node-version: 22
+          cache: pnpm
 
-      - name: Terraform validate (staging)
+      # tokens.css is committed, so the local token-forge dependency is not
+      # required to build. Strip the file: link rather than pointing CI at a
+      # path that only exists on a workstation.
+      - name: Install dependencies
         run: |
-          cd infra/envs/staging
-          terraform init -backend=false
-          terraform validate
+          sed -i '/@nwalker\/token-forge/d' package.json
+          pnpm install --no-frozen-lockfile --ignore-scripts
+
+      # Regenerate shipped.json from the canonical wins log so the deployed
+      # site always reflects src/data/wins.md — no hand-editing required.
+      - name: Generate shipped.json from wins.md
+        run: python3 scripts/generate-shipped.py
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Unit tests
+        run: pnpm test
+
+      # Project /resume.pdf from nwalker85/resume. Do not run ReportLab.
+      - name: Project résumé from nwalker85/resume
+        run: |
+          chmod +x scripts/project-resume.sh
+          ./scripts/project-resume.sh
+
+      - name: Static export
+        run: pnpm build
+
+      - name: Verify the export is a real site
+        run: |
+          test -f out/index.html || { echo "out/index.html missing"; exit 1; }
+          test -f out/architecture/index.html || { echo "architecture route missing"; exit 1; }
+          test -f out/CNAME || { echo "out/CNAME missing"; exit 1; }
+          echo "exported $(find out -name '*.html' | wc -l) html files"
+          du -sh out
 
   # --------------------------------------------------------------------------
-  # Build and push Docker image
+  # Deploy — builds the static export and pushes it to the gh-pages branch,
+  # which is the GitHub Pages publishing source. Runs in a single job so there
+  # is no artifact pass between containers (avoids the download-artifact
+  # extraction problem). No cloud provider, no environment gate, no credential
+  # to rotate.
   # --------------------------------------------------------------------------
-  build:
-    needs: validate
-    if: github.event_name == 'push'
+  deploy:
+    needs: verify
+    if: github.event_name != 'pull_request' && needs.verify.result == 'success'
     runs-on: ubuntu-latest
-    outputs:
-      image_tag: ${{ steps.meta.outputs.image_tag }}
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - name: Configure AWS credentials (OIDC)
-        uses: aws-actions/configure-aws-credentials@v4
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
         with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
+          version: 9.15.9
 
-      - name: Login to Amazon ECR
-        id: ecr
-        uses: aws-actions/amazon-ecr-login@v2
-
-      - name: Set image tag
-        id: meta
-        env:
-          SHA: ${{ github.sha }}
-        run: echo "image_tag=${SHA::7}" >> "$GITHUB_OUTPUT"
-
-      - name: Build and push
-        env:
-          REGISTRY: ${{ steps.ecr.outputs.registry }}
-          TAG: ${{ steps.meta.outputs.image_tag }}
-        run: |
-          docker build \
-            --platform linux/amd64 \
-            --tag "$REGISTRY/$ECR_REPOSITORY:$TAG" \
-            --tag "$REGISTRY/$ECR_REPOSITORY:latest" \
-            .
-          docker push "$REGISTRY/$ECR_REPOSITORY:$TAG"
-          docker push "$REGISTRY/$ECR_REPOSITORY:latest"
-
-  # --------------------------------------------------------------------------
-  # Deploy to staging (on push to develop)
-  # --------------------------------------------------------------------------
-  deploy-staging:
-    needs: build
-    if: github.ref == 'refs/heads/develop'
-    runs-on: ubuntu-latest
-    environment:
-      name: staging
-      url: https://staging.nwalker.cc
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Configure AWS credentials (OIDC)
-        uses: aws-actions/configure-aws-credentials@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
+          node-version: 22
+          cache: pnpm
 
-      - name: Setup Terraform
-        uses: hashicorp/setup-terraform@v3
+      - name: Install dependencies
+        run: |
+          sed -i '/@nwalker\/token-forge/d' package.json
+          pnpm install --no-frozen-lockfile --ignore-scripts
+
+      # Regenerate shipped.json from the canonical wins log so the deployed
+      # site always reflects src/data/wins.md — no hand-editing required.
+      - name: Generate shipped.json from wins.md
+        run: python3 scripts/generate-shipped.py
+
+      - name: Static export
+        run: pnpm build
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          terraform_version: 1.6
-
-      - name: Terraform Apply (staging)
-        env:
-          IMAGE_TAG: ${{ needs.build.outputs.image_tag }}
-        run: |
-          cd infra/envs/staging
-          terraform init
-          terraform apply -auto-approve -var="image_tag=$IMAGE_TAG"
-
-      - name: Deploy to ECS
-        run: |
-          aws ecs update-service \
-            --cluster "$ECS_CLUSTER" \
-            --service portfolio-staging \
-            --force-new-deployment \
-            --region "$AWS_REGION"
-          aws ecs wait services-stable \
-            --cluster "$ECS_CLUSTER" \
-            --services portfolio-staging \
-            --region "$AWS_REGION"
-
-  # --------------------------------------------------------------------------
-  # Deploy to production (on version tag, manual approval)
-  # --------------------------------------------------------------------------
-  deploy-production:
-    needs: build
-    if: startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
-    environment:
-      name: production
-      url: https://nwalker.cc
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Configure AWS credentials (OIDC)
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          aws-region: ${{ env.AWS_REGION }}
-
-      - name: Setup Terraform
-        uses: hashicorp/setup-terraform@v3
-        with:
-          terraform_version: 1.6
-
-      - name: Terraform Apply (production)
-        env:
-          IMAGE_TAG: ${{ needs.build.outputs.image_tag }}
-        run: |
-          cd infra/envs/production
-          terraform init
-          terraform apply -auto-approve -var="image_tag=$IMAGE_TAG"
-
-      - name: Deploy to ECS
-        run: |
-          aws ecs update-service \
-            --cluster "$ECS_CLUSTER" \
-            --service portfolio-production \
-            --force-new-deployment \
-            --region "$AWS_REGION"
-          aws ecs wait services-stable \
-            --cluster "$ECS_CLUSTER" \
-            --services portfolio-production \
-            --region "$AWS_REGION"
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          force_orphan: true

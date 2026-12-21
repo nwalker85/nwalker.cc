@@ -1,0 +1,37 @@
+name: Weekly Digest
+
+# Every Monday, generate a digest of the previous week's wins from
+# src/data/wins.md and commit it to digests/. Keeps the "what shipped"
+# summary current without manual assembly.
+on:
+  schedule:
+    - cron: '0 8 * * 1'  # 08:00 UTC every Monday
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: true
+
+      - name: Generate weekly digest
+        run: python3 scripts/generate-weekly-digest.py
+
+      - name: Commit digest if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet; then
+            echo "No changes to digest."
+          else
+            git add digests/
+            git commit -m "chore(digest): regenerate weekly digest"
+
+            # Push only on the default branch to avoid loop-prone branches.
+            git push origin HEAD:develop
+          fi

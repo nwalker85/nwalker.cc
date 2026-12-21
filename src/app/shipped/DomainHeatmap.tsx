@@ -21,6 +21,9 @@ export type HeatmapData = {
   layers: HeatmapLayer[]
   totalRepos: number
   maxScore: number
+  totalCommits?: number
+  activeRepos?: number
+  source?: string
 }
 
 const GROUP_COLORS: Record<string, string> = {
@@ -64,40 +67,22 @@ const GROUP_COLORS: Record<string, string> = {
   admission: 'var(--accent-dark)',
 }
 
-// Uniform cell grid — every repo is one cell; activity = color intensity,
-// never ragged block dimensions.
-const CELL = 28
-const GAP = 6
-const LEVEL_ALPHA = [0, 0.10, 0.26, 0.50, 1.0] // level 0..4
-
-function levelForScore(score: number, maxScore: number): number {
-  if (score === 0) return 0
-  const ratio = maxScore > 0 ? score / maxScore : 0
-  if (ratio > 0.75) return 4
-  if (ratio > 0.5) return 3
-  if (ratio > 0.25) return 2
-  return 1
+// Map normalized size (1..100) to pixel dimensions.
+function sizeToPx(size: number): { w: number; h: number } {
+  const w = 48 + (size / 100) * 112 // 48px .. 160px
+  const h = 24 + (size / 100) * 32 // 24px .. 56px
+  return { w, h }
 }
 
-function layerNameFor(lid: number): string {
-  const names: Record<number, string> = {
-    1: 'Physical / Infrastructure',
-    2: 'Network / Overlay',
-    3: 'Identity / Access',
-    4: 'Platform / Compute',
-    5: 'Observability / Operations',
-    6: 'Runtime / Execution',
-    7: 'Application / Product',
-    8: 'Knowledge / Domain',
-    9: 'Governance / Policy',
-  }
-  return names[lid] ?? `Layer ${lid}`
+function activityAlpha(score: number, maxScore: number): number {
+  if (score === 0) return 0
+  const ratio = maxScore > 0 ? score / maxScore : 0
+  return 0.15 + ratio * 0.85 // 15% .. 100%
 }
 
 type Tooltip = {
   repo: HeatmapRepo
   layer: number
-  level: number
   x: number
   y: number
 } | null
@@ -115,7 +100,6 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
     [data],
   )
 
-  // Groups actually present in this dataset, for a condensed legend.
   const presentGroups = useMemo(() => {
     const groups = new Set<string>()
     for (const layer of data.layers) {
@@ -125,7 +109,7 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
   }, [data.layers])
 
   const showTooltip = useCallback(
-    (event: React.MouseEvent, repo: HeatmapRepo, layer: number, level: number) => {
+    (event: React.MouseEvent, repo: HeatmapRepo, layer: number) => {
       const wrap = wrapRef.current
       const cell = event.currentTarget as HTMLElement
       if (!wrap || !cell) return
@@ -134,7 +118,6 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
       setTooltip({
         repo,
         layer,
-        level,
         x: crect.left - wrect.left,
         y: crect.top - wrect.top - 26,
       })
@@ -156,22 +139,22 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
             Estate by Layer & Activity
           </p>
           <h2 id="domain-heatmap-heading" className="mt-2 text-2xl font-medium tracking-tight text-[var(--text-primary)]">
-            The estate, one layer at a time
+            Commits across the estate (last 365 days)
           </h2>
           <p className="mt-1 text-xs text-[var(--text-secondary)]">
-            {totalActive} of {data.totalRepos} repos show win activity (last 365 days).
+            {data.totalCommits?.toLocaleString() ?? 0} commits ·
+            {data.activeRepos ?? totalActive} active repos ·
+            {data.totalRepos} tracked
           </p>
         </div>
         <p className="text-sm text-[var(--text-muted)]">
-          Cell intensity = activity · color = domain group · hover for detail
+          Block size = commits · color = domain group · hover for detail
         </p>
       </div>
 
       <div className="space-y-10">
         {data.layers.map((layer) => {
           const active = layer.repos.filter((r) => r.score > 0)
-          const level = layer.repos.reduce((m, r) => Math.max(m, levelForScore(r.score, data.maxScore)), 0)
-          const color = GROUP_COLORS[active[0]?.group ?? ''] ?? 'var(--text-secondary)'
           return (
             <div
               key={layer.layer}
@@ -192,7 +175,7 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
                       active.length > 0 ? 'text-[var(--text-primary)]' : 'text-[var(--text-muted)]'
                     }`}
                   >
-                    {layerNameFor(layer.layer)}
+                    {layer.name}
                   </span>
                 </div>
                 <span
@@ -206,44 +189,80 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
                     className="w-1.5 h-1.5 rounded-full"
                     style={{ backgroundColor: active.length > 0 ? 'var(--primary-light)' : 'var(--text-muted)' }}
                   />
-                  {active.length} active of {layer.repos.length}
+                  {active.length} of {layer.repos.length} active
                 </span>
               </div>
 
-              {/* Repo cells */}
-              <div
-                className="flex flex-wrap items-start gap-x-[6px] gap-y-4 min-w-0"
-              >
+              {/* Repo blocks */}
+              <div className="flex flex-wrap items-start gap-x-3 gap-y-4 min-w-0">
                 {layer.repos.map((repo) => {
-                  const lvl = levelForScore(repo.score, data.maxScore)
-                  const active = lvl > 0
+                  const { w, h } = sizeToPx(repo.size)
+                  const isActive = repo.score > 0
                   const color = GROUP_COLORS[repo.group] ?? 'var(--text-secondary)'
-                  const alpha = LEVEL_ALPHA[lvl]
+                  const alpha = activityAlpha(repo.score, data.maxScore)
                   return (
                     <div
                       key={repo.name}
-                      onMouseEnter={(e) => showTooltip(e, repo, layer.layer, lvl)}
+                      onMouseEnter={(e) => showTooltip(e, repo, layer.layer)}
                       onMouseLeave={hideTooltip}
-                      className={`relative group cursor-default w-[28px] h-[28px] shrink-0`}
+                      className="relative group cursor-default shrink-0"
                     >
+                      {/* Background placeholder */}
                       <div
-                        className="absolute inset-0 rounded-[5px] border border-[var(--edge)]/40 bg-[var(--surface-variant)] transition-all group-hover:border-[var(--primary)]/60"
+                        className="absolute inset-0 rounded-[6px] border border-[var(--edge)]/40 bg-[var(--surface-variant)] transition-all group-hover:border-[var(--primary)]/60"
+                        style={{ width: `${w}px`, height: `${h}px` }}
                       />
-                      {active && (
+                      {/* Activity fill */}
+                      {isActive && (
                         <div
-                          className="absolute inset-[1px] rounded-[3px] transition-opacity"
+                          className="absolute inset-[1px] rounded-[4px] transition-all duration-200 group-hover:opacity-90"
                           style={{
+                            width: `${w - 2}px`,
+                            height: `${h - 2}px`,
                             backgroundColor: color,
                             opacity: alpha,
                           }}
                         />
                       )}
-                      {active && (
-                        <span
-                          className="relative z-10 font-[family-name:var(--font-mono)] text-[9px] font-medium leading-none"
-                          style={{ color: lvl >= 3 ? 'var(--text-primary)' : 'var(--text-secondary)' }}
+                      {/* Label + score */}
+                      {isActive && (
+                        <div
+                          className="relative z-10 flex flex-col items-start gap-0.5 pointer-events-none"
+                          style={{ width: `${w}px` }}
                         >
-                          {repo.score}
+                          <span
+                            className={`font-[family-name:var(--font-mono)] font-medium leading-none truncate ${
+                              alpha > 0.5 ? 'text-[var(--text-primary)]' : 'text-[var(--text-secondary)]'
+                            }`}
+                            style={{
+                              fontSize: `${Math.max(9, 11 - (repo.size / 100) * 2)}px`,
+                            }}
+                            title={repo.label}
+                          >
+                            {repo.label}
+                          </span>
+                          <span
+                            className="font-[family-name:var(--font-mono)] text-[10px] font-medium opacity-70 block"
+                            style={{ color }}
+                          >
+                            {repo.score} commits
+                          </span>
+                        </div>
+                      )}
+                      {/* Inactive dim state */}
+                      {!isActive && (
+                        <span
+                          className="absolute z-10 font-[family-name:var(--font-mono)] text-[10px] font-light text-[var(--text-muted)] leading-none"
+                          style={{
+                            width: `${w}px`,
+                            height: `${h}px`,
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                          }}
+                          title={repo.label}
+                        >
+                          {repo.label}
                         </span>
                       )}
                     </div>
@@ -262,49 +281,48 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
           style={{ left: tooltip.x, top: tooltip.y }}
         >
           <div
-            className="rounded border border-[var(--edge)] bg-[var(--surface-variant)] px-2.5 py-1.5 font-[family-name:var(--font-mono)] text-[11px] leading-none text-[var(--text-secondary)] shadow-xl"
+            className="rounded border border-[var(--edge)] bg-[var(--surface-variant)] px-3 py-2 font-[family-name:var(--font-mono)] text-[11px] leading-none shadow-xl"
           >
             <div className="text-[var(--text-primary)] font-medium">{tooltip.repo.label}</div>
-            <div className="mt-0.5">
-              <span className="text-[var(--text-muted)]">L{tooltip.layer}</span>{' · '}
-              <span className="text-[var(--text-muted)]">score {tooltip.repo.score}</span>{' · '}
-              <span
-                className="text-[10px] font-medium"
-                style={{ color: GROUP_COLORS[tooltip.repo.group] ?? 'var(--text-secondary)' }}
-              >
-                {tooltip.repo.group.replace(/^[a-z]/, (c) => c.toUpperCase())}
-              </span>
+            <div className="mt-1 space-y-0.5 text-[var(--text-secondary)]">
+              <div>
+                <span className="text-[var(--text-primary)] font-medium">{tooltip.repo.score}</span>{' '}
+                commits (last 365 days)
+              </div>
+              <div>
+                L{tooltip.layer} ·{' '}
+                <span
+                  className="text-[10px] font-medium"
+                  style={{ color: GROUP_COLORS[tooltip.repo.group] ?? 'var(--text-secondary)' }}
+                >
+                  {tooltip.repo.group.replace(/^[a-z]/, (c) => c.toUpperCase())}
+                </span>
+              </div>
             </div>
           </div>
         </div>
       )}
 
-      {/* Activity level legend */}
+      {/* Activity opacity legend */}
       <div className="mt-6 flex flex-wrap items-center gap-3 text-[10px] text-[var(--text-muted)] font-[family-name:var(--font-mono)]">
-        <span className="font-medium uppercase tracking-[0.2em]">Activity</span>
+        <span className="font-medium uppercase tracking-[0.2em]">Commit density</span>
         {[0, 1, 2, 3, 4].map((level) => (
-          <div
-            key={level}
-            className="flex flex-col items-center gap-1"
-          >
+          <div key={level} className="flex flex-col items-center gap-1">
             <div
-              className={`rounded-[3px] w-5 h-5 border border-[var(--edge)] ${
-                level === 0 ? 'bg-[var(--surface-variant)]' : ''
-              }`}
+              className={`rounded-[4px] w-6 h-6 border border-[var(--edge)]`}
               style={{
-                backgroundColor:
-                  level === 0
-                    ? 'var(--surface-variant)'
-                    : `color-mix(in srgb, transparent ${100 - LEVEL_ALPHA[level] * 100}%, var(--primary))`,
+                backgroundColor: `color-mix(in srgb, transparent ${
+                  100 - (0.15 + (level / 4) * 0.85) * 100
+                }%, var(--primary))`,
               }}
             />
             <span>{level}</span>
           </div>
         ))}
-        <span className="text-xs">inactive → active</span>
+        <span className="text-xs">fewer → more commits</span>
       </div>
 
-      {/* Group color legend (present groups only, condensed) */}
+      {/* Group color legend (present groups only) */}
       <div className="mt-8 flex flex-wrap items-center gap-2 text-[10px] text-[var(--text-muted)] font-[family-name:var(--font-mono)]">
         <span className="font-medium uppercase tracking-[0.2em]">Domain groups</span>
         {presentGroups.map((group) => (
@@ -318,6 +336,10 @@ export function DomainHeatmap({ data }: { data: HeatmapData }) {
           </span>
         ))}
       </div>
+
+      <p className="mt-6 text-[10px] text-[var(--text-muted)] font-[family-name:var(--font-mono)]">
+        Source: GitHub commit API · {data.source ?? ''}
+      </p>
     </section>
   )
 }
